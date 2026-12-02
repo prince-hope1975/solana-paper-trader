@@ -1,0 +1,68 @@
+name: Live Solana Paper Trader (4h)
+
+on:
+  schedule:
+    # Runs 3 minutes after every 4-hour UTC candle close (6x/day, 24/7 while PC is off)
+    - cron: "3 0,4,8,12,16,20 * * *"
+  workflow_dispatch:
+    inputs:
+      notify_always:
+        description: "Force send a test alert to ntfy/Telegram right now"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-trader-ledger
+  cancel-in-progress: false
+
+jobs:
+  run-paper-cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "pyproject.toml"
+
+      - name: Install lightweight dependencies
+        run: python -m pip install --upgrade pip && pip install numpy requests rich
+
+      - name: Run 4h live paper-trading scan and update ledger
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.notify_always }}" = "true" ]; then
+            PYTHONPATH=src python3 scripts/run_paper_trader.py --once --notify-always
+          else
+            PYTHONPATH=src python3 scripts/run_paper_trader.py --once --notify
+          fi
+
+      - name: Commit updated SQLite ledger and live dashboard
+        run: |
+          git config user.name "quant-paper-bot"
+          git config user.email "quant-paper-bot@users.noreply.github.com"
+          git add data/paper_trading.db PAPER_DASHBOARD.md reports/paper_status.json reports/figures/paper_equity.svg || true
+          if ! git diff --cached --quiet; then
+            git commit -m "paper: 4h scan update $(date -u +'%Y-%m-%d %H:%MZ')"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No ledger changes to commit."
+          fi

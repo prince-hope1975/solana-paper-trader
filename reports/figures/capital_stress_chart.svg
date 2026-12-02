@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390">
+<rect width="100%" height="100%" fill="#0b1120" rx="8"/>
+<text x="24" y="28" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="700">Capital Tier ($100 to $10,000) & 2x Cost Stress Test</text>
+<text x="24" y="47" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Net 900-Day Return & Max Drawdown under Realistic Solana DEX Fees vs 2x Stress vs Low-Fee CLOB</text>
+<line x1="270.0" y1="64" x2="270.0" y2="354" stroke="#475569" stroke-width="1.2"/>
+<text x="258" y="85.9" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$100 (1-slot) | Solana DEX Base</text>
+<rect x="270.0" y="71.2" width="301.8" height="20.3" fill="#22c55e" rx="3"/>
+<text x="577.8" y="85.9" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+35.8% (DD -34.8%)</text>
+<text x="258" y="122.1" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$100 (2-slot) | Solana DEX Base</text>
+<rect x="270.0" y="107.5" width="553.8" height="20.3" fill="#22c55e" rx="3"/>
+<text x="829.8" y="122.1" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+65.7% (DD -28.6%)</text>
+<text x="258" y="158.4" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$100 (2-slot) | Solana DEX 2x Stress</text>
+<rect x="270.0" y="143.8" width="268.3" height="20.3" fill="#22c55e" rx="3"/>
+<text x="544.3" y="158.4" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+31.8% (DD -31.8%)</text>
+<text x="258" y="194.6" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$500 (2-slot) | Solana DEX Base</text>
+<rect x="270.0" y="180.0" width="519.3" height="20.3" fill="#22c55e" rx="3"/>
+<text x="795.3" y="194.6" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+61.6% (DD -28.8%)</text>
+<text x="258" y="230.9" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$2,000 (3-slot) | Solana DEX Base</text>
+<rect x="270.0" y="216.2" width="392.1" height="20.3" fill="#22c55e" rx="3"/>
+<text x="668.1" y="230.9" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+46.5% (DD -30.0%)</text>
+<text x="258" y="267.1" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$2,000 (3-slot) | Solana DEX 2x Stress</text>
+<rect x="270.0" y="252.5" width="127.9" height="20.3" fill="#22c55e" rx="3"/>
+<text x="403.9" y="267.1" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+15.2% (DD -33.9%)</text>
+<text x="258" y="303.4" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$2,000 (3-slot) | Low-Fee Spot/CLOB</text>
+<rect x="270.0" y="288.8" width="570.0" height="20.3" fill="#22c55e" rx="3"/>
+<text x="846.0" y="303.4" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+67.6% (DD -28.8%)</text>
+<text x="258" y="339.6" text-anchor="end" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">$10,000 (3-slot) | Solana DEX Base</text>
+<rect x="270.0" y="325.0" width="270.2" height="20.3" fill="#22c55e" rx="3"/>
+<text x="546.2" y="339.6" text-anchor="start" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11">+32.0% (DD -30.6%)</text>
+</svg>

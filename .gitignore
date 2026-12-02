@@ -1,0 +1,14 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Heavy raw & historical OHLCV caches (re-fetchable via scripts/02_fetch_data.py)
+data/raw/
+data/processed/
+data/*.log
+
+# Keep live SQLite paper-trading ledger tracked for GitHub Actions persistence!
+!data/paper_trading.db

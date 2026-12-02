@@ -1,0 +1,63 @@
+{
+  "strategy_id": "SOL_SYNC_LIQ_SNIPER_V1",
+  "name": "Solana Synchronized Liquidation Washout Sniper (Spot Long-Only)",
+  "selected_chain": "Solana",
+  "router": "Jupiter Aggregator (Raydium / Orca / Meteora)",
+  "timeframe": "4h",
+  "bar_seconds": 14400,
+  "universe": {
+    "min_24h_volume_usd": 1000000.0,
+    "min_history_bars": 125,
+    "symbols": [
+      "SOL", "BTC", "ETH", "LINK", "JUP", "RAY", "JTO", "PYTH", "ORCA",
+      "KMNO", "W", "TNSR", "RENDER", "IO", "FIDA", "BONK", "WIF", "BOME",
+      "PENGU", "PNUT", "ACT", "TRUMP", "LAYER", "GMT", "AUDIO", "AIXBT",
+      "VIRTUAL", "PUMP", "ME"
+    ]
+  },
+  "signal": {
+    "ema_span": 50,
+    "vol_window": 42,
+    "wash_dist_ema50": -0.15,
+    "wash_breadth_min": 0.45,
+    "hold_bars": 18,
+    "hold_hours": 72,
+    "reentry_cooldown_bars": 6,
+    "hard_stop_pct": 0.18,
+    "gross_exposure": 0.95,
+    "ranking_rule": "lowest_realized_vol_among_washed_liquid_survivors",
+    "weighting_rule": "inverse_volatility_capped"
+  },
+  "capital_profiles": {
+    "starter_100": {
+      "initial_capital_usd": 100.0,
+      "max_positions": 2,
+      "max_single_weight": 0.55,
+      "notes": "2-slot inverse-vol sizing ($45-$55/position); avoids gas/min-order drag while keeping diversification."
+    },
+    "scaled_2000": {
+      "initial_capital_usd": 2000.0,
+      "max_positions": 3,
+      "max_single_weight": 0.55,
+      "notes": "3-slot inverse-vol sizing (~$630/position); optimal risk-adjusted OOS Sharpe & drawdown profile."
+    }
+  },
+  "execution_cost_assumptions": {
+    "fee_bps": 25.0,
+    "base_slippage_bps": 10.0,
+    "impact_coeff": 0.08,
+    "vol_slippage_mult": 0.03,
+    "stop_extra_slippage_bps": 15.0,
+    "gas_usd_per_tx": 0.005,
+    "min_trade_usd": 5.0
+  },
+  "optional_track_b_hyperliquid": {
+    "name": "Hyperliquid L1 Quality-vs-Junk Dispersion (1x Unlevered Market-Neutral)",
+    "chain": "Hyperliquid L1",
+    "long_basket": ["BTC", "ETH", "SOL", "LINK"],
+    "long_gross": 0.60,
+    "short_top_n_highest_vol_alts": 5,
+    "short_gross": 0.40,
+    "rebalance_hours": 168
+  }
+}

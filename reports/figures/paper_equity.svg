@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<rect width="100%" height="100%" fill="#0b1120" rx="8"/>
+<text x="76" y="28" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="700">Live Paper-Trading Equity Curve (SOL_SYNC_LIQ_SNIPER_V1)</text>
+<text x="76" y="47" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Real-time fake-money simulation with 25bps Solana DEX fees + slippage + gas</text>
+<line x1="76" y1="378.0" x2="930" y2="378.0" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="382.0" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">-1.2%</text>
+<line x1="76" y1="315.2" x2="930" y2="315.2" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="319.2" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">-0.7%</text>
+<line x1="76" y1="252.4" x2="930" y2="252.4" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="256.4" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">-0.2%</text>
+<line x1="76" y1="189.6" x2="930" y2="189.6" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="193.6" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">0.2%</text>
+<line x1="76" y1="126.8" x2="930" y2="126.8" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="130.8" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">0.7%</text>
+<line x1="76" y1="64.0" x2="930" y2="64.0" stroke="#1e293b" stroke-width="1"/>
+<text x="66" y="68.0" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">1.2%</text>
+<line x1="76" y1="221.0" x2="930" y2="221.0" stroke="#475569" stroke-width="1.2"/>
+<text x="76.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<text x="76.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<text x="76.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,221.0 930.0,221.0"/>
+<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,221.0 930.0,221.0"/>
+<rect x="76" y="415" width="12" height="10" fill="#22c55e" rx="2"/>
+<text x="93" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">starter_100 (+0.0%)</text>
+<rect x="237" y="415" width="12" height="10" fill="#38bdf8" rx="2"/>
+<text x="254" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">scaled_2000 (+0.0%)</text>
+</svg>

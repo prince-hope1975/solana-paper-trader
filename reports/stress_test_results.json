@@ -1,0 +1,843 @@
+{
+  "winner_3slot_2000": {
+    "metrics": {
+      "total_return_pct": 46.51,
+      "cagr_pct": 17.65,
+      "annual_vol_pct": 29.58,
+      "sharpe": 0.7,
+      "sortino": 0.183,
+      "max_drawdown_pct": -30.01,
+      "calmar": 0.588,
+      "n_trades": 62,
+      "win_rate_pct": 69.35,
+      "profit_factor": 1.751,
+      "avg_win_pct": 8.08,
+      "avg_loss_pct": -10.41,
+      "expectancy_pct": 2.412,
+      "avg_hold_hours": 69.6,
+      "avg_exposure_pct": 6.7,
+      "total_fees_usd": 208.66,
+      "total_slippage_usd": 431.13,
+      "total_gas_usd": 0.62,
+      "total_costs_usd": 640.4,
+      "cost_drag_pct_of_init": 32.02,
+      "final_equity_usd": 2930.23
+    },
+    "split": {
+      "split_date_utc": "2025-12-24",
+      "in_sample": {
+        "return_pct": 33.11,
+        "sharpe": 0.747,
+        "max_dd_pct": -30.01,
+        "n_trades": 47
+      },
+      "out_of_sample": {
+        "return_pct": 10.06,
+        "sharpe": 0.727,
+        "max_dd_pct": -12.93,
+        "n_trades": 15
+      },
+      "quarters": [
+        {
+          "return_pct": -9.01,
+          "sharpe": -0.131,
+          "max_dd_pct": -30.01,
+          "period": "Q1",
+          "start": "2024-07-27",
+          "end": "2025-02-26"
+        },
+        {
+          "return_pct": 23.78,
+          "sharpe": 1.497,
+          "max_dd_pct": -14.99,
+          "period": "Q2",
+          "start": "2025-02-26",
+          "end": "2025-09-29"
+        },
+        {
+          "return_pct": 19.13,
+          "sharpe": 1.36,
+          "max_dd_pct": -12.93,
+          "period": "Q3",
+          "start": "2025-09-29",
+          "end": "2026-05-01"
+        },
+        {
+          "return_pct": 13.85,
+          "sharpe": 1.632,
+          "max_dd_pct": -4.31,
+          "period": "Q4",
+          "start": "2026-05-01",
+          "end": "2026-12-02"
+        }
+      ],
+      "positive_quarters": 3
+    },
+    "monte_carlo": {
+      "n_trades": 62,
+      "obs_mean_trade_ret_pct": 2.412,
+      "prob_profit_pct": 94.05,
+      "p_value_expectancy": 0.0485,
+      "mc_median_return_pct": 55.9,
+      "mc_p05_return_pct": -3.02,
+      "mc_p95_return_pct": 152.96,
+      "mc_median_max_dd_pct": -16.31,
+      "mc_p95_max_dd_pct": -30.72,
+      "risk_of_40pct_dd_pct": 0.85
+    }
+  },
+  "winner_2slot_100": {
+    "metrics": {
+      "total_return_pct": 65.69,
+      "cagr_pct": 23.98,
+      "annual_vol_pct": 31.24,
+      "sharpe": 0.845,
+      "sortino": 0.23,
+      "max_drawdown_pct": -28.65,
+      "calmar": 0.837,
+      "n_trades": 42,
+      "win_rate_pct": 66.67,
+      "profit_factor": 2.026,
+      "avg_win_pct": 9.31,
+      "avg_loss_pct": -9.37,
+      "expectancy_pct": 3.085,
+      "avg_hold_hours": 70.4,
+      "avg_exposure_pct": 6.8,
+      "total_fees_usd": 11.42,
+      "total_slippage_usd": 15.1,
+      "total_gas_usd": 0.42,
+      "total_costs_usd": 26.95,
+      "cost_drag_pct_of_init": 26.95,
+      "final_equity_usd": 165.69
+    },
+    "split": {
+      "split_date_utc": "2025-12-24",
+      "in_sample": {
+        "return_pct": 49.17,
+        "sharpe": 0.935,
+        "max_dd_pct": -28.65,
+        "n_trades": 32
+      },
+      "out_of_sample": {
+        "return_pct": 11.08,
+        "sharpe": 0.788,
+        "max_dd_pct": -13.64,
+        "n_trades": 10
+      },
+      "quarters": [
+        {
+          "return_pct": 0.19,
+          "sharpe": 0.25,
+          "max_dd_pct": -28.65,
+          "period": "Q1",
+          "start": "2024-07-27",
+          "end": "2025-02-26"
+        },
+        {
+          "return_pct": 23.01,
+          "sharpe": 1.392,
+          "max_dd_pct": -18.85,
+          "period": "Q2",
+          "start": "2025-02-26",
+          "end": "2025-09-29"
+        },
+        {
+          "return_pct": 22.81,
+          "sharpe": 1.536,
+          "max_dd_pct": -13.64,
+          "period": "Q3",
+          "start": "2025-09-29",
+          "end": "2026-05-01"
+        },
+        {
+          "return_pct": 14.56,
+          "sharpe": 1.791,
+          "max_dd_pct": -3.66,
+          "period": "Q4",
+          "start": "2026-05-01",
+          "end": "2026-12-02"
+        }
+      ],
+      "positive_quarters": 4
+    },
+    "monte_carlo": {
+      "n_trades": 42,
+      "obs_mean_trade_ret_pct": 3.085,
+      "prob_profit_pct": 94.65,
+      "p_value_expectancy": 0.042,
+      "mc_median_return_pct": 75.77,
+      "mc_p05_return_pct": -2.5,
+      "mc_p95_return_pct": 221.79,
+      "mc_median_max_dd_pct": -18.97,
+      "mc_p95_max_dd_pct": -36.58,
+      "risk_of_40pct_dd_pct": 2.9
+    }
+  },
+  "benchmarks_900d": {
+    "BH_BTC": {
+      "metrics": {
+        "total_return_pct": -12.77,
+        "cagr_pct": -5.65,
+        "annual_vol_pct": 44.78,
+        "sharpe": 0.094,
+        "sortino": 0.093,
+        "max_drawdown_pct": -54.46,
+        "calmar": -0.104,
+        "n_trades": 1,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "avg_win_pct": 0.0,
+        "avg_loss_pct": -12.9,
+        "expectancy_pct": -12.897,
+        "avg_hold_hours": 20592.0,
+        "avg_exposure_pct": 99.1,
+        "total_fees_usd": 9.27,
+        "total_slippage_usd": 6.16,
+        "total_gas_usd": 0.01,
+        "total_costs_usd": 15.44,
+        "cost_drag_pct_of_init": 0.77,
+        "final_equity_usd": 1744.65
+      },
+      "split": {
+        "split_date_utc": "2025-12-24",
+        "in_sample": {
+          "return_pct": 27.58,
+          "sharpe": 0.603,
+          "max_dd_pct": -34.18,
+          "n_trades": 0
+        },
+        "out_of_sample": {
+          "return_pct": -31.29,
+          "sharpe": -0.753,
+          "max_dd_pct": -41.37,
+          "n_trades": 1
+        },
+        "quarters": [
+          {
+            "return_pct": 27.91,
+            "sharpe": 1.071,
+            "max_dd_pct": -25.96,
+            "period": "Q1",
+            "start": "2024-07-27",
+            "end": "2025-02-26"
+          },
+          {
+            "return_pct": 33.12,
+            "sharpe": 1.382,
+            "max_dd_pct": -20.22,
+            "period": "Q2",
+            "start": "2025-02-26",
+            "end": "2025-09-29"
+          },
+          {
+            "return_pct": -29.69,
+            "sharpe": -1.081,
+            "max_dd_pct": -49.56,
+            "period": "Q3",
+            "start": "2025-09-29",
+            "end": "2026-05-01"
+          },
+          {
+            "return_pct": -23.86,
+            "sharpe": -0.997,
+            "max_dd_pct": -34.29,
+            "period": "Q4",
+            "start": "2026-05-01",
+            "end": "2026-12-02"
+          }
+        ],
+        "positive_quarters": 2
+      }
+    },
+    "BH_SOL": {
+      "metrics": {
+        "total_return_pct": -60.78,
+        "cagr_pct": -32.86,
+        "annual_vol_pct": 74.15,
+        "sharpe": -0.167,
+        "sortino": -0.167,
+        "max_drawdown_pct": -77.95,
+        "calmar": -0.422,
+        "n_trades": 1,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "avg_win_pct": 0.0,
+        "avg_loss_pct": -61.39,
+        "expectancy_pct": -61.393,
+        "avg_hold_hours": 20592.0,
+        "avg_exposure_pct": 98.5,
+        "total_fees_usd": 6.87,
+        "total_slippage_usd": 5.44,
+        "total_gas_usd": 0.01,
+        "total_costs_usd": 12.31,
+        "cost_drag_pct_of_init": 0.62,
+        "final_equity_usd": 784.43
+      },
+      "split": {
+        "split_date_utc": "2025-12-24",
+        "in_sample": {
+          "return_pct": -33.91,
+          "sharpe": 0.057,
+          "max_dd_pct": -65.63,
+          "n_trades": 0
+        },
+        "out_of_sample": {
+          "return_pct": -39.98,
+          "sharpe": -0.621,
+          "max_dd_pct": -57.35,
+          "n_trades": 1
+        },
+        "quarters": [
+          {
+            "return_pct": -25.13,
+            "sharpe": -0.151,
+            "max_dd_pct": -52.06,
+            "period": "Q1",
+            "start": "2024-07-27",
+            "end": "2025-02-26"
+          },
+          {
+            "return_pct": 58.55,
+            "sharpe": 1.385,
+            "max_dd_pct": -45.17,
+            "period": "Q2",
+            "start": "2025-02-26",
+            "end": "2025-09-29"
+          },
+          {
+            "return_pct": -59.04,
+            "sharpe": -1.748,
+            "max_dd_pct": -67.04,
+            "period": "Q3",
+            "start": "2025-09-29",
+            "end": "2026-05-01"
+          },
+          {
+            "return_pct": -13.8,
+            "sharpe": -0.171,
+            "max_dd_pct": -45.9,
+            "period": "Q4",
+            "start": "2026-05-01",
+            "end": "2026-12-02"
+          }
+        ],
+        "positive_quarters": 1
+      }
+    },
+    "EW_SOLANA_UNIVERSE": {
+      "metrics": {
+        "total_return_pct": -80.43,
+        "cagr_pct": -50.06,
+        "annual_vol_pct": 70.15,
+        "sharpe": -0.637,
+        "sortino": -0.607,
+        "max_drawdown_pct": -87.36,
+        "calmar": -0.573,
+        "n_trades": 66,
+        "win_rate_pct": 18.18,
+        "profit_factor": 0.021,
+        "avg_win_pct": 17.43,
+        "avg_loss_pct": -53.08,
+        "expectancy_pct": -40.262,
+        "avg_hold_hours": 5924.5,
+        "avg_exposure_pct": 73.1,
+        "total_fees_usd": 14.05,
+        "total_slippage_usd": 16.16,
+        "total_gas_usd": 0.66,
+        "total_costs_usd": 30.87,
+        "cost_drag_pct_of_init": 1.54,
+        "final_equity_usd": 391.36
+      },
+      "split": {
+        "split_date_utc": "2025-12-24",
+        "in_sample": {
+          "return_pct": -73.62,
+          "sharpe": -0.718,
+          "max_dd_pct": -82.43,
+          "n_trades": 16
+        },
+        "out_of_sample": {
+          "return_pct": -25.47,
+          "sharpe": -0.491,
+          "max_dd_pct": -39.48,
+          "n_trades": 50
+        },
+        "quarters": [
+          {
+            "return_pct": -43.35,
+            "sharpe": -0.475,
+            "max_dd_pct": -64.24,
+            "period": "Q1",
+            "start": "2024-07-27",
+            "end": "2025-02-26"
+          },
+          {
+            "return_pct": -16.06,
+            "sharpe": -0.072,
+            "max_dd_pct": -45.52,
+            "period": "Q2",
+            "start": "2025-02-26",
+            "end": "2025-09-29"
+          },
+          {
+            "return_pct": -50.44,
+            "sharpe": -2.035,
+            "max_dd_pct": -58.32,
+            "period": "Q3",
+            "start": "2025-09-29",
+            "end": "2026-05-01"
+          },
+          {
+            "return_pct": -13.02,
+            "sharpe": -0.279,
+            "max_dd_pct": -33.6,
+            "period": "Q4",
+            "start": "2026-05-01",
+            "end": "2026-12-02"
+          }
+        ],
+        "positive_quarters": 0
+      }
+    },
+    "S1_Naive_Mom_Baseline": {
+      "metrics": {
+        "total_return_pct": -95.25,
+        "cagr_pct": -72.66,
+        "annual_vol_pct": 63.59,
+        "sharpe": -1.723,
+        "sortino": -1.232,
+        "max_drawdown_pct": -95.55,
+        "calmar": -0.76,
+        "n_trades": 504,
+        "win_rate_pct": 31.35,
+        "profit_factor": 0.621,
+        "avg_win_pct": 9.17,
+        "avg_loss_pct": -6.74,
+        "expectancy_pct": -1.75,
+        "avg_hold_hours": 48.5,
+        "avg_exposure_pct": 36.2,
+        "total_fees_usd": 544.41,
+        "total_slippage_usd": 826.86,
+        "total_gas_usd": 5.04,
+        "total_costs_usd": 1376.3,
+        "cost_drag_pct_of_init": 68.82,
+        "final_equity_usd": 94.97
+      },
+      "split": {
+        "split_date_utc": "2025-12-24",
+        "in_sample": {
+          "return_pct": -77.72,
+          "sharpe": -1.334,
+          "max_dd_pct": -79.31,
+          "n_trades": 273
+        },
+        "out_of_sample": {
+          "return_pct": -78.69,
+          "sharpe": -2.324,
+          "max_dd_pct": -80.87,
+          "n_trades": 231
+        },
+        "quarters": [
+          {
+            "return_pct": -31.09,
+            "sharpe": -0.667,
+            "max_dd_pct": -35.96,
+            "period": "Q1",
+            "start": "2024-07-27",
+            "end": "2025-02-26"
+          },
+          {
+            "return_pct": -62.93,
+            "sharpe": -1.949,
+            "max_dd_pct": -64.32,
+            "period": "Q2",
+            "start": "2025-02-26",
+            "end": "2025-09-29"
+          },
+          {
+            "return_pct": -49.99,
+            "sharpe": -1.837,
+            "max_dd_pct": -53.71,
+            "period": "Q3",
+            "start": "2025-09-29",
+            "end": "2026-05-01"
+          },
+          {
+            "return_pct": -62.85,
+            "sharpe": -2.51,
+            "max_dd_pct": -72.22,
+            "period": "Q4",
+            "start": "2026-05-01",
+            "end": "2026-12-02"
+          }
+        ],
+        "positive_quarters": 0
+      }
+    }
+  },
+  "optional_track_b_hyperliquid": {
+    "zero_funding_drag": {
+      "full": {
+        "return_pct": 76.74,
+        "sharpe": 1.032,
+        "max_dd_pct": -21.28
+      },
+      "is": {
+        "return_pct": 65.12,
+        "sharpe": 1.362,
+        "max_dd_pct": -21.28
+      },
+      "oos": {
+        "return_pct": 7.55,
+        "sharpe": 0.449,
+        "max_dd_pct": -14.9
+      }
+    },
+    "adverse_10pct_funding_drag": {
+      "full": {
+        "return_pct": 60.89,
+        "sharpe": 0.884,
+        "max_dd_pct": -21.68
+      },
+      "is": {
+        "return_pct": 56.07,
+        "sharpe": 1.225,
+        "max_dd_pct": -21.68
+      },
+      "oos": {
+        "return_pct": 3.58,
+        "sharpe": 0.278,
+        "max_dd_pct": -15.15
+      }
+    }
+  },
+  "stress_matrix": [
+    {
+      "scenario": "$100 (1-slot) | Solana DEX Base",
+      "capital_usd": 100.0,
+      "max_positions": 1,
+      "venue": "solana_dex_realistic",
+      "total_return_pct": 35.8,
+      "cagr_pct": 13.91,
+      "annual_vol_pct": 30.65,
+      "sharpe": 0.58,
+      "sortino": 0.152,
+      "max_drawdown_pct": -34.77,
+      "calmar": 0.4,
+      "n_trades": 21,
+      "win_rate_pct": 66.67,
+      "profit_factor": 1.577,
+      "avg_win_pct": 8.03,
+      "avg_loss_pct": -9.9,
+      "expectancy_pct": 2.056,
+      "avg_hold_hours": 70.3,
+      "avg_exposure_pct": 6.8,
+      "total_fees_usd": 9.51,
+      "total_slippage_usd": 13.58,
+      "total_gas_usd": 0.21,
+      "total_costs_usd": 23.3,
+      "cost_drag_pct_of_init": 23.3,
+      "final_equity_usd": 135.8,
+      "is_return_pct": 19.04,
+      "is_sharpe": 0.522,
+      "oos_return_pct": 14.07,
+      "oos_sharpe": 0.928,
+      "oos_max_dd_pct": -12.71
+    },
+    {
+      "scenario": "$100 (2-slot) | Solana DEX Base",
+      "capital_usd": 100.0,
+      "max_positions": 2,
+      "venue": "solana_dex_realistic",
+      "total_return_pct": 65.69,
+      "cagr_pct": 23.98,
+      "annual_vol_pct": 31.24,
+      "sharpe": 0.845,
+      "sortino": 0.23,
+      "max_drawdown_pct": -28.65,
+      "calmar": 0.837,
+      "n_trades": 42,
+      "win_rate_pct": 66.67,
+      "profit_factor": 2.026,
+      "avg_win_pct": 9.31,
+      "avg_loss_pct": -9.37,
+      "expectancy_pct": 3.085,
+      "avg_hold_hours": 70.4,
+      "avg_exposure_pct": 6.8,
+      "total_fees_usd": 11.42,
+      "total_slippage_usd": 15.1,
+      "total_gas_usd": 0.42,
+      "total_costs_usd": 26.95,
+      "cost_drag_pct_of_init": 26.95,
+      "final_equity_usd": 165.69,
+      "is_return_pct": 49.17,
+      "is_sharpe": 0.935,
+      "oos_return_pct": 11.08,
+      "oos_sharpe": 0.788,
+      "oos_max_dd_pct": -13.64
+    },
+    {
+      "scenario": "$100 (2-slot) | Solana DEX 2x Stress",
+      "capital_usd": 100.0,
+      "max_positions": 2,
+      "venue": "solana_dex_stress_2x",
+      "total_return_pct": 31.82,
+      "cagr_pct": 12.48,
+      "annual_vol_pct": 31.75,
+      "sharpe": 0.531,
+      "sortino": 0.141,
+      "max_drawdown_pct": -31.81,
+      "calmar": 0.392,
+      "n_trades": 42,
+      "win_rate_pct": 64.29,
+      "profit_factor": 1.466,
+      "avg_win_pct": 8.45,
+      "avg_loss_pct": -9.83,
+      "expectancy_pct": 1.924,
+      "avg_hold_hours": 70.4,
+      "avg_exposure_pct": 6.8,
+      "total_fees_usd": 14.01,
+      "total_slippage_usd": 27.93,
+      "total_gas_usd": 4.2,
+      "total_costs_usd": 46.14,
+      "cost_drag_pct_of_init": 46.14,
+      "final_equity_usd": 131.82,
+      "is_return_pct": 24.53,
+      "is_sharpe": 0.597,
+      "oos_return_pct": 5.85,
+      "oos_sharpe": 0.458,
+      "oos_max_dd_pct": -14.46
+    },
+    {
+      "scenario": "$500 (2-slot) | Solana DEX Base",
+      "capital_usd": 500.0,
+      "max_positions": 2,
+      "venue": "solana_dex_realistic",
+      "total_return_pct": 61.6,
+      "cagr_pct": 22.66,
+      "annual_vol_pct": 31.27,
+      "sharpe": 0.811,
+      "sortino": 0.22,
+      "max_drawdown_pct": -28.75,
+      "calmar": 0.788,
+      "n_trades": 42,
+      "win_rate_pct": 66.67,
+      "profit_factor": 1.952,
+      "avg_win_pct": 9.17,
+      "avg_loss_pct": -9.47,
+      "expectancy_pct": 2.953,
+      "avg_hold_hours": 70.4,
+      "avg_exposure_pct": 6.8,
+      "total_fees_usd": 56.51,
+      "total_slippage_usd": 92.17,
+      "total_gas_usd": 0.42,
+      "total_costs_usd": 149.09,
+      "cost_drag_pct_of_init": 29.82,
+      "final_equity_usd": 808.01,
+      "is_return_pct": 46.84,
+      "is_sharpe": 0.906,
+      "oos_return_pct": 10.05,
+      "oos_sharpe": 0.723,
+      "oos_max_dd_pct": -13.75
+    },
+    {
+      "scenario": "$2,000 (3-slot) | Solana DEX Base",
+      "capital_usd": 2000.0,
+      "max_positions": 3,
+      "venue": "solana_dex_realistic",
+      "total_return_pct": 46.51,
+      "cagr_pct": 17.65,
+      "annual_vol_pct": 29.58,
+      "sharpe": 0.7,
+      "sortino": 0.183,
+      "max_drawdown_pct": -30.01,
+      "calmar": 0.588,
+      "n_trades": 62,
+      "win_rate_pct": 69.35,
+      "profit_factor": 1.751,
+      "avg_win_pct": 8.08,
+      "avg_loss_pct": -10.41,
+      "expectancy_pct": 2.412,
+      "avg_hold_hours": 69.6,
+      "avg_exposure_pct": 6.7,
+      "total_fees_usd": 208.66,
+      "total_slippage_usd": 431.13,
+      "total_gas_usd": 0.62,
+      "total_costs_usd": 640.4,
+      "cost_drag_pct_of_init": 32.02,
+      "final_equity_usd": 2930.23,
+      "is_return_pct": 33.11,
+      "is_sharpe": 0.747,
+      "oos_return_pct": 10.06,
+      "oos_sharpe": 0.727,
+      "oos_max_dd_pct": -12.93
+    },
+    {
+      "scenario": "$2,000 (3-slot) | Solana DEX 2x Stress",
+      "capital_usd": 2000.0,
+      "max_positions": 3,
+      "venue": "solana_dex_stress_2x",
+      "total_return_pct": 15.17,
+      "cagr_pct": 6.2,
+      "annual_vol_pct": 30.23,
+      "sharpe": 0.353,
+      "sortino": 0.091,
+      "max_drawdown_pct": -33.94,
+      "calmar": 0.183,
+      "n_trades": 62,
+      "win_rate_pct": 61.29,
+      "profit_factor": 1.228,
+      "avg_win_pct": 7.79,
+      "avg_loss_pct": -9.29,
+      "expectancy_pct": 1.179,
+      "avg_hold_hours": 69.6,
+      "avg_exposure_pct": 6.7,
+      "total_fees_usd": 256.56,
+      "total_slippage_usd": 743.33,
+      "total_gas_usd": 6.2,
+      "total_costs_usd": 1006.09,
+      "cost_drag_pct_of_init": 50.3,
+      "final_equity_usd": 2303.47,
+      "is_return_pct": 11.04,
+      "is_sharpe": 0.39,
+      "oos_return_pct": 3.72,
+      "oos_sharpe": 0.321,
+      "oos_max_dd_pct": -13.92
+    },
+    {
+      "scenario": "$2,000 (3-slot) | Low-Fee Spot/CLOB",
+      "capital_usd": 2000.0,
+      "max_positions": 3,
+      "venue": "low_fee_spot",
+      "total_return_pct": 67.61,
+      "cagr_pct": 24.58,
+      "annual_vol_pct": 29.35,
+      "sharpe": 0.898,
+      "sortino": 0.238,
+      "max_drawdown_pct": -28.75,
+      "calmar": 0.855,
+      "n_trades": 62,
+      "win_rate_pct": 69.35,
+      "profit_factor": 2.142,
+      "avg_win_pct": 8.79,
+      "avg_loss_pct": -9.75,
+      "expectancy_pct": 3.11,
+      "avg_hold_hours": 69.6,
+      "avg_exposure_pct": 6.7,
+      "total_fees_usd": 89.78,
+      "total_slippage_usd": 292.61,
+      "total_gas_usd": 0.0,
+      "total_costs_usd": 382.39,
+      "cost_drag_pct_of_init": 19.12,
+      "final_equity_usd": 3352.12,
+      "is_return_pct": 47.12,
+      "is_sharpe": 0.949,
+      "oos_return_pct": 13.92,
+      "oos_sharpe": 0.967,
+      "oos_max_dd_pct": -12.35
+    },
+    {
+      "scenario": "$10,000 (3-slot) | Solana DEX Base",
+      "capital_usd": 10000.0,
+      "max_positions": 3,
+      "venue": "solana_dex_realistic",
+      "total_return_pct": 32.05,
+      "cagr_pct": 12.56,
+      "annual_vol_pct": 29.73,
+      "sharpe": 0.549,
+      "sortino": 0.143,
+      "max_drawdown_pct": -30.64,
+      "calmar": 0.41,
+      "n_trades": 62,
+      "win_rate_pct": 67.74,
+      "profit_factor": 1.5,
+      "avg_win_pct": 7.67,
+      "avg_loss_pct": -10.33,
+      "expectancy_pct": 1.863,
+      "avg_hold_hours": 69.6,
+      "avg_exposure_pct": 6.7,
+      "total_fees_usd": 997.19,
+      "total_slippage_usd": 3179.41,
+      "total_gas_usd": 0.62,
+      "total_costs_usd": 4177.23,
+      "cost_drag_pct_of_init": 41.77,
+      "final_equity_usd": 13205.05,
+      "is_return_pct": 24.76,
+      "is_sharpe": 0.619,
+      "oos_return_pct": 5.84,
+      "oos_sharpe": 0.457,
+      "oos_max_dd_pct": -13.51
+    }
+  ],
+  "cross_timeframe_1h_180d": {
+    "3slot_2000": {
+      "total_return_pct": 6.18,
+      "cagr_pct": 13.68,
+      "annual_vol_pct": 15.92,
+      "sharpe": 0.884,
+      "sortino": 0.213,
+      "max_drawdown_pct": -6.65,
+      "calmar": 2.057,
+      "n_trades": 6,
+      "win_rate_pct": 83.33,
+      "profit_factor": 145.861,
+      "avg_win_pct": 3.88,
+      "avg_loss_pct": -0.13,
+      "expectancy_pct": 3.211,
+      "avg_hold_hours": 73.0,
+      "avg_exposure_pct": 3.4,
+      "total_fees_usd": 19.51,
+      "total_slippage_usd": 68.99,
+      "total_gas_usd": 0.06,
+      "total_costs_usd": 88.56,
+      "cost_drag_pct_of_init": 4.43,
+      "final_equity_usd": 2123.61
+    },
+    "2slot_100": {
+      "total_return_pct": 6.69,
+      "cagr_pct": 14.86,
+      "annual_vol_pct": 15.21,
+      "sharpe": 0.986,
+      "sortino": 0.236,
+      "max_drawdown_pct": -5.84,
+      "calmar": 2.546,
+      "n_trades": 4,
+      "win_rate_pct": 100.0,
+      "profit_factor": 10.0,
+      "avg_win_pct": 3.47,
+      "avg_loss_pct": 0.0,
+      "expectancy_pct": 3.465,
+      "avg_hold_hours": 73.0,
+      "avg_exposure_pct": 3.4,
+      "total_fees_usd": 0.98,
+      "total_slippage_usd": 1.28,
+      "total_gas_usd": 0.04,
+      "total_costs_usd": 2.31,
+      "cost_drag_pct_of_init": 2.31,
+      "final_equity_usd": 106.69
+    },
+    "BH_SOL_180d": {
+      "total_return_pct": 4.78,
+      "cagr_pct": 10.51,
+      "annual_vol_pct": 59.21,
+      "sharpe": 0.465,
+      "sortino": 0.472,
+      "max_drawdown_pct": -47.15,
+      "calmar": 0.223,
+      "n_trades": 1,
+      "win_rate_pct": 100.0,
+      "profit_factor": 10.0,
+      "avg_win_pct": 4.83,
+      "avg_loss_pct": 0.0,
+      "expectancy_pct": 4.83,
+      "avg_hold_hours": 4098.0,
+      "avg_exposure_pct": 99.2,
+      "total_fees_usd": 10.15,
+      "total_slippage_usd": 33.88,
+      "total_gas_usd": 0.01,
+      "total_costs_usd": 44.04,
+      "cost_drag_pct_of_init": 2.2,
+      "final_equity_usd": 2095.64
+    }
+  }
+}
