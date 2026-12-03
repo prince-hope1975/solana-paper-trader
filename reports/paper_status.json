@@ -1,74 +1,74 @@
 {
-  "timestamp_utc": "2026-12-02T08:00:00+00:00",
-  "eligible_tokens": 17,
-  "washed_tokens": 1,
-  "washed_breadth_pct": 5.9,
+  "timestamp_utc": "2026-12-03T12:00:00+00:00",
+  "eligible_tokens": 20,
+  "washed_tokens": 0,
+  "washed_breadth_pct": 0.0,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
   "closest_candidates": [
     {
-      "symbol": "ACT",
-      "price": 0.00671,
-      "dist_ema50_pct": -19.36,
-      "vol_std_pct": 4.2,
-      "vol_24h_m": 1.22,
-      "is_washed": true
-    },
-    {
-      "symbol": "TRUMP",
-      "price": 0.79,
-      "dist_ema50_pct": -3.45,
-      "vol_std_pct": 5.87,
-      "vol_24h_m": 61.04,
-      "is_washed": false
-    },
-    {
-      "symbol": "VIRTUAL",
-      "price": 0.3558,
-      "dist_ema50_pct": -2.45,
-      "vol_std_pct": 1.55,
-      "vol_24h_m": 2.04,
-      "is_washed": false
-    },
-    {
-      "symbol": "RENDER",
-      "price": 1.292,
-      "dist_ema50_pct": -1.87,
-      "vol_std_pct": 1.45,
-      "vol_24h_m": 1.33,
-      "is_washed": false
-    },
-    {
-      "symbol": "LINK",
-      "price": 8.978,
-      "dist_ema50_pct": -1.54,
-      "vol_std_pct": 1.34,
-      "vol_24h_m": 19.07,
-      "is_washed": false
-    },
-    {
-      "symbol": "JTO",
-      "price": 0.2313,
-      "dist_ema50_pct": -1.02,
-      "vol_std_pct": 1.87,
-      "vol_24h_m": 1.14,
-      "is_washed": false
-    },
-    {
       "symbol": "BTC",
-      "price": 60026.04,
-      "dist_ema50_pct": -0.56,
-      "vol_std_pct": 0.99,
-      "vol_24h_m": 1173.94,
+      "price": 54682.14,
+      "dist_ema50_pct": -8.21,
+      "vol_std_pct": 1.72,
+      "vol_24h_m": 5409.94,
+      "is_washed": false
+    },
+    {
+      "symbol": "IO",
+      "price": 0.091,
+      "dist_ema50_pct": -5.11,
+      "vol_std_pct": 1.89,
+      "vol_24h_m": 1.26,
+      "is_washed": false
+    },
+    {
+      "symbol": "JUP",
+      "price": 0.227,
+      "dist_ema50_pct": -4.6,
+      "vol_std_pct": 2.13,
+      "vol_24h_m": 3.21,
+      "is_washed": false
+    },
+    {
+      "symbol": "SOL",
+      "price": 68.14,
+      "dist_ema50_pct": -4.42,
+      "vol_std_pct": 1.84,
+      "vol_24h_m": 449.1,
+      "is_washed": false
+    },
+    {
+      "symbol": "PENGU",
+      "price": 0.004248,
+      "dist_ema50_pct": -3.55,
+      "vol_std_pct": 1.97,
+      "vol_24h_m": 5.24,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1681.7,
-      "dist_ema50_pct": -0.2,
-      "vol_std_pct": 1.07,
-      "vol_24h_m": 469.89,
+      "price": 1611.11,
+      "dist_ema50_pct": -3.49,
+      "vol_std_pct": 1.71,
+      "vol_24h_m": 1375.87,
+      "is_washed": false
+    },
+    {
+      "symbol": "VIRTUAL",
+      "price": 0.3485,
+      "dist_ema50_pct": -3.47,
+      "vol_std_pct": 2.01,
+      "vol_24h_m": 3.2,
+      "is_washed": false
+    },
+    {
+      "symbol": "RENDER",
+      "price": 1.257,
+      "dist_ema50_pct": -3.47,
+      "vol_std_pct": 1.44,
+      "vol_24h_m": 5.3,
       "is_washed": false
     }
   ],
