@@ -2,8 +2,8 @@ name: Live Solana Paper Trader (4h)
 
 on:
   schedule:
-    # Runs 3 minutes after every 4-hour UTC candle close (6x/day, 24/7 while PC is off)
-    - cron: "3 0,4,8,12,16,20 * * *"
+    # Runs 17 minutes after every 4-hour UTC candle close (avoids top-of-hour GitHub queue delays)
+    - cron: "17 0,4,8,12,16,20 * * *"
   workflow_dispatch:
     inputs:
       notify_always:

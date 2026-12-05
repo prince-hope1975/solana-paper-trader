@@ -111,7 +111,8 @@ def main() -> None:
         print_dashboard(console, status, scan_result=result)
 
         if args.notify or args.notify_always:
-            alert_res = dispatch_alerts(result, force_always=args.notify_always)
+            price_map = {s.symbol: s.last_close for s in states}
+            alert_res = dispatch_alerts(result, force_always=args.notify_always, price_map=price_map)
             console.print(
                 f"\n[bold]Alerts:[/bold] send={alert_res['should_send']} | "
                 f"ntfy={alert_res['ntfy']} | telegram={alert_res['telegram']}"
