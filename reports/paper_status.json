@@ -1,87 +1,118 @@
 {
-  "timestamp_utc": "2026-12-04T16:00:00+00:00",
-  "eligible_tokens": 18,
-  "washed_tokens": 2,
-  "washed_breadth_pct": 11.1,
+  "timestamp_utc": "2026-12-05T00:00:00+00:00",
+  "eligible_tokens": 20,
+  "washed_tokens": 17,
+  "washed_breadth_pct": 85.0,
   "trigger_threshold_pct": 45.0,
-  "signal_triggered": false,
-  "events": [],
+  "signal_triggered": true,
+  "events": [
+    "[starter_100] BUY  LINK $49.29 @ $7.4213 (stop $6.0855, dist -15.7%)",
+    "[starter_100] BUY  RENDER $45.71 @ $1.0452 (stop $0.8571, dist -17.2%)",
+    "[scaled_2000] BUY  LINK $678.89 @ $7.4247 (stop $6.0883, dist -15.7%)",
+    "[scaled_2000] BUY  RENDER $629.63 @ $1.0464 (stop $0.8581, dist -17.2%)",
+    "[scaled_2000] BUY  SOL $591.49 @ $56.4311 (stop $46.2735, dist -18.5%)"
+  ],
   "closest_candidates": [
     {
       "symbol": "JTO",
-      "price": 0.1824,
-      "dist_ema50_pct": -18.18,
-      "vol_std_pct": 2.63,
-      "vol_24h_m": 2.03,
+      "price": 0.1586,
+      "dist_ema50_pct": -27.22,
+      "vol_std_pct": 3.33,
+      "vol_24h_m": 2.53,
       "is_washed": true
     },
     {
-      "symbol": "BTC",
-      "price": 48786.33,
-      "dist_ema50_pct": -15.15,
-      "vol_std_pct": 2.12,
-      "vol_24h_m": 5003.91,
+      "symbol": "IO",
+      "price": 0.07,
+      "dist_ema50_pct": -23.23,
+      "vol_std_pct": 2.83,
+      "vol_24h_m": 1.59,
       "is_washed": true
     },
     {
       "symbol": "VIRTUAL",
-      "price": 0.3046,
-      "dist_ema50_pct": -13.23,
-      "vol_std_pct": 2.23,
-      "vol_24h_m": 2.52,
-      "is_washed": false
+      "price": 0.2661,
+      "dist_ema50_pct": -22.77,
+      "vol_std_pct": 2.9,
+      "vol_24h_m": 3.91,
+      "is_washed": true
+    },
+    {
+      "symbol": "BTC",
+      "price": 44132.06,
+      "dist_ema50_pct": -21.92,
+      "vol_std_pct": 2.35,
+      "vol_24h_m": 7053.7,
+      "is_washed": true
+    },
+    {
+      "symbol": "BOME",
+      "price": 0.000378,
+      "dist_ema50_pct": -20.65,
+      "vol_std_pct": 3.2,
+      "vol_24h_m": 2.43,
+      "is_washed": true
     },
     {
       "symbol": "PENGU",
-      "price": 0.003757,
-      "dist_ema50_pct": -12.17,
-      "vol_std_pct": 2.39,
-      "vol_24h_m": 4.96,
-      "is_washed": false
-    },
-    {
-      "symbol": "SOL",
-      "price": 62.13,
-      "dist_ema50_pct": -11.26,
-      "vol_std_pct": 2.04,
-      "vol_24h_m": 489.2,
-      "is_washed": false
-    },
-    {
-      "symbol": "RENDER",
-      "price": 1.148,
-      "dist_ema50_pct": -10.04,
-      "vol_std_pct": 1.62,
-      "vol_24h_m": 4.18,
-      "is_washed": false
-    },
-    {
-      "symbol": "PYTH",
-      "price": 0.04254,
-      "dist_ema50_pct": -9.89,
-      "vol_std_pct": 2.87,
-      "vol_24h_m": 2.0,
-      "is_washed": false
+      "price": 0.003358,
+      "dist_ema50_pct": -20.2,
+      "vol_std_pct": 2.78,
+      "vol_24h_m": 8.43,
+      "is_washed": true
     },
     {
       "symbol": "W",
-      "price": 0.00796,
-      "dist_ema50_pct": -9.34,
-      "vol_std_pct": 2.14,
-      "vol_24h_m": 1.27,
-      "is_washed": false
+      "price": 0.00702,
+      "dist_ema50_pct": -18.74,
+      "vol_std_pct": 3.0,
+      "vol_24h_m": 2.35,
+      "is_washed": true
+    },
+    {
+      "symbol": "SOL",
+      "price": 56.27,
+      "dist_ema50_pct": -18.46,
+      "vol_std_pct": 2.32,
+      "vol_24h_m": 777.51,
+      "is_washed": true
     }
   ],
   "accounts": [
     {
       "account_id": "starter_100",
       "initial_capital_usd": 100.0,
-      "equity_usd": 100.0,
-      "cash_usd": 100.0,
-      "return_pct": 0.0,
-      "exposure_pct": 0.0,
+      "equity_usd": 99.47,
+      "cash_usd": 5.0,
+      "return_pct": -0.53,
+      "exposure_pct": 95.0,
       "max_positions": 2,
-      "open_positions": [],
+      "open_positions": [
+        {
+          "account_id": "starter_100",
+          "symbol": "LINK",
+          "entry_ts": 1796428800,
+          "entry_price": 7.421310306883993,
+          "qty": 6.624169328564938,
+          "cost_basis_usd": 49.288224173056435,
+          "stop_price": 6.085474451644875,
+          "entry_fee_usd": 0.12320806043264108,
+          "entry_slippage_usd": 0.14116308124324917,
+          "entry_gas_usd": 0.005
+        },
+        {
+          "account_id": "starter_100",
+          "symbol": "RENDER",
+          "entry_ts": 1796428800,
+          "entry_price": 1.0452485848614375,
+          "qty": 43.618819051948435,
+          "cost_basis_usd": 45.71177582694357,
+          "stop_price": 0.8571038395863788,
+          "entry_fee_usd": 0.11426693956735892,
+          "entry_slippage_usd": 0.14169943524593975,
+          "entry_gas_usd": 0.005
+        }
+      ],
       "closed_trades_count": 0,
       "win_rate_pct": 0.0,
       "total_costs_usd": 0,
@@ -90,12 +121,49 @@
     {
       "account_id": "scaled_2000",
       "initial_capital_usd": 2000.0,
-      "equity_usd": 2000.0,
-      "cash_usd": 2000.0,
-      "return_pct": 0.0,
-      "exposure_pct": 0.0,
+      "equity_usd": 1988.64,
+      "cash_usd": 100.0,
+      "return_pct": -0.57,
+      "exposure_pct": 95.0,
       "max_positions": 3,
-      "open_positions": [],
+      "open_positions": [
+        {
+          "account_id": "scaled_2000",
+          "symbol": "LINK",
+          "entry_ts": 1796428800,
+          "entry_price": 7.424700275016335,
+          "qty": 91.20699498607554,
+          "cost_basis_usd": 678.8868052697028,
+          "stop_price": 6.088254225513395,
+          "entry_fee_usd": 1.697204513174257,
+          "entry_slippage_usd": 2.2528378595694676,
+          "entry_gas_usd": 0.005
+        },
+        {
+          "account_id": "scaled_2000",
+          "symbol": "RENDER",
+          "entry_ts": 1796428800,
+          "entry_price": 1.046432301264413,
+          "qty": 600.1787415956553,
+          "cost_basis_usd": 629.6254729202216,
+          "stop_price": 0.8580744870368188,
+          "entry_fee_usd": 1.574051182300554,
+          "entry_slippage_usd": 2.6601729952482174,
+          "entry_gas_usd": 0.005
+        },
+        {
+          "account_id": "scaled_2000",
+          "symbol": "SOL",
+          "entry_ts": 1796428800,
+          "entry_price": 56.43107655796653,
+          "qty": 10.455303194499454,
+          "cost_basis_usd": 591.4877218100759,
+          "stop_price": 46.27348277753256,
+          "entry_fee_usd": 1.4787068045251897,
+          "entry_slippage_usd": 1.6841042510662874,
+          "entry_gas_usd": 0.005
+        }
+      ],
       "closed_trades_count": 0,
       "win_rate_pct": 0.0,
       "total_costs_usd": 0,
