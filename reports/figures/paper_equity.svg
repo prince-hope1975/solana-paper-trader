@@ -16,15 +16,15 @@
 <text x="66" y="68.0" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">5.0%</text>
 <line x1="76" y1="228.9" x2="930" y2="228.9" stroke="#475569" stroke-width="1.2"/>
 <text x="76.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
-<text x="231.3" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
-<text x="386.5" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-03</text>
-<text x="619.5" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-05</text>
-<text x="774.7" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-05</text>
+<text x="218.3" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
+<text x="431.8" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-04</text>
+<text x="574.2" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-05</text>
+<text x="787.7" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-06</text>
 <text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-06</text>
-<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,228.9 153.6,228.9 231.3,228.9 308.9,228.9 386.5,228.9 464.2,228.9 541.8,228.9 619.5,246.4 697.1,187.3 774.7,356.3 852.4,274.0 930.0,148.5"/>
-<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,228.9 153.6,228.9 231.3,228.9 308.9,228.9 386.5,228.9 464.2,228.9 541.8,228.9 619.5,247.7 697.1,180.5 774.7,324.0 852.4,216.1 930.0,85.7"/>
+<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,228.9 147.2,228.9 218.3,228.9 289.5,228.9 360.7,228.9 431.8,228.9 503.0,228.9 574.2,246.4 645.3,187.3 716.5,356.3 787.7,274.0 858.8,148.5 930.0,189.4"/>
+<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,228.9 147.2,228.9 218.3,228.9 289.5,228.9 360.7,228.9 431.8,228.9 503.0,228.9 574.2,247.7 645.3,180.5 716.5,324.0 787.7,216.1 858.8,85.7 930.0,123.0"/>
 <rect x="76" y="415" width="12" height="10" fill="#22c55e" rx="2"/>
-<text x="93" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">starter_100 (+2.4%)</text>
+<text x="93" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">starter_100 (+1.2%)</text>
 <rect x="237" y="415" width="12" height="10" fill="#38bdf8" rx="2"/>
-<text x="254" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">scaled_2000 (+4.3%)</text>
+<text x="254" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">scaled_2000 (+3.2%)</text>
 </svg>

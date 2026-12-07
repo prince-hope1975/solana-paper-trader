@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-12-06T12:00:00+00:00",
-  "eligible_tokens": 17,
+  "timestamp_utc": "2026-12-06T20:00:00+00:00",
+  "eligible_tokens": 16,
   "washed_tokens": 0,
   "washed_breadth_pct": 0.0,
   "trigger_threshold_pct": 45.0,
@@ -9,66 +9,66 @@
   "closest_candidates": [
     {
       "symbol": "VIRTUAL",
-      "price": 0.2713,
-      "dist_ema50_pct": -14.94,
+      "price": 0.2678,
+      "dist_ema50_pct": -14.99,
       "vol_std_pct": 3.21,
-      "vol_24h_m": 1.89,
+      "vol_24h_m": 1.65,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 46416.87,
-      "dist_ema50_pct": -12.04,
+      "price": 46428.74,
+      "dist_ema50_pct": -11.21,
       "vol_std_pct": 2.59,
-      "vol_24h_m": 2421.68,
+      "vol_24h_m": 2028.53,
       "is_washed": false
     },
     {
       "symbol": "PENGU",
-      "price": 0.003551,
-      "dist_ema50_pct": -10.39,
-      "vol_std_pct": 2.96,
-      "vol_24h_m": 5.17,
-      "is_washed": false
-    },
-    {
-      "symbol": "BOME",
-      "price": 0.000401,
-      "dist_ema50_pct": -10.24,
-      "vol_std_pct": 3.79,
-      "vol_24h_m": 1.46,
+      "price": 0.003495,
+      "dist_ema50_pct": -11.01,
+      "vol_std_pct": 2.94,
+      "vol_24h_m": 4.4,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.075,
-      "dist_ema50_pct": -9.49,
+      "price": 1.059,
+      "dist_ema50_pct": -10.13,
       "vol_std_pct": 2.51,
-      "vol_24h_m": 4.98,
+      "vol_24h_m": 3.89,
       "is_washed": false
     },
     {
       "symbol": "LINK",
-      "price": 7.629,
-      "dist_ema50_pct": -8.64,
+      "price": 7.548,
+      "dist_ema50_pct": -8.94,
       "vol_std_pct": 2.4,
-      "vol_24h_m": 23.27,
+      "vol_24h_m": 17.75,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1436.38,
-      "dist_ema50_pct": -7.34,
-      "vol_std_pct": 2.63,
-      "vol_24h_m": 1218.58,
+      "price": 1431.96,
+      "dist_ema50_pct": -7.12,
+      "vol_std_pct": 2.64,
+      "vol_24h_m": 927.93,
       "is_washed": false
     },
     {
-      "symbol": "PUMP",
-      "price": 0.002339,
-      "dist_ema50_pct": -7.19,
-      "vol_std_pct": 3.38,
-      "vol_24h_m": 12.17,
+      "symbol": "BOME",
+      "price": 0.000413,
+      "dist_ema50_pct": -6.87,
+      "vol_std_pct": 3.81,
+      "vol_24h_m": 1.14,
+      "is_washed": false
+    },
+    {
+      "symbol": "SOL",
+      "price": 61.2,
+      "dist_ema50_pct": -6.4,
+      "vol_std_pct": 2.69,
+      "vol_24h_m": 350.16,
       "is_washed": false
     }
   ],
@@ -76,9 +76,9 @@
     {
       "account_id": "starter_100",
       "initial_capital_usd": 100.0,
-      "equity_usd": 102.43,
+      "equity_usd": 101.19,
       "cash_usd": 5.0,
-      "return_pct": 2.43,
+      "return_pct": 1.19,
       "exposure_pct": 95.1,
       "max_positions": 2,
       "open_positions": [
@@ -115,9 +115,9 @@
     {
       "account_id": "scaled_2000",
       "initial_capital_usd": 2000.0,
-      "equity_usd": 2086.42,
+      "equity_usd": 2063.88,
       "cash_usd": 100.0,
-      "return_pct": 4.32,
+      "return_pct": 3.19,
       "exposure_pct": 95.2,
       "max_positions": 3,
       "open_positions": [
