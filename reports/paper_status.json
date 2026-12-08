@@ -1,74 +1,80 @@
 {
-  "timestamp_utc": "2026-12-07T08:00:00+00:00",
-  "eligible_tokens": 18,
-  "washed_tokens": 1,
-  "washed_breadth_pct": 5.6,
+  "timestamp_utc": "2026-12-08T00:00:00+00:00",
+  "eligible_tokens": 15,
+  "washed_tokens": 0,
+  "washed_breadth_pct": 0.0,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
-  "events": [],
+  "events": [
+    "[starter_100] SELL LINK @ $7.4080 (hold_complete_72h) PnL $-0.34 (-0.7%)",
+    "[starter_100] SELL RENDER @ $1.0814 (hold_complete_72h) PnL $+1.33 (+2.9%)",
+    "[scaled_2000] SELL LINK @ $7.3998 (hold_complete_72h) PnL $-5.67 (-0.8%)",
+    "[scaled_2000] SELL RENDER @ $1.0789 (hold_complete_72h) PnL $+16.25 (+2.6%)",
+    "[scaled_2000] SELL SOL @ $59.2241 (hold_complete_72h) PnL $+26.17 (+4.4%)"
+  ],
   "closest_candidates": [
     {
-      "symbol": "JTO",
-      "price": 0.1592,
-      "dist_ema50_pct": -17.32,
-      "vol_std_pct": 3.57,
-      "vol_24h_m": 1.29,
-      "is_washed": true
-    },
-    {
       "symbol": "VIRTUAL",
-      "price": 0.2702,
-      "dist_ema50_pct": -12.81,
-      "vol_std_pct": 3.21,
-      "vol_24h_m": 1.68,
+      "price": 0.265,
+      "dist_ema50_pct": -12.65,
+      "vol_std_pct": 3.12,
+      "vol_24h_m": 1.31,
       "is_washed": false
     },
     {
       "symbol": "PENGU",
-      "price": 0.003506,
-      "dist_ema50_pct": -9.67,
-      "vol_std_pct": 2.95,
-      "vol_24h_m": 3.42,
-      "is_washed": false
-    },
-    {
-      "symbol": "BTC",
-      "price": 47599.32,
-      "dist_ema50_pct": -8.03,
-      "vol_std_pct": 2.62,
-      "vol_24h_m": 2401.15,
+      "price": 0.00339,
+      "dist_ema50_pct": -11.14,
+      "vol_std_pct": 2.85,
+      "vol_24h_m": 2.22,
       "is_washed": false
     },
     {
       "symbol": "LINK",
-      "price": 7.609,
-      "dist_ema50_pct": -7.36,
-      "vol_std_pct": 2.4,
-      "vol_24h_m": 18.2,
+      "price": 7.422,
+      "dist_ema50_pct": -8.39,
+      "vol_std_pct": 2.33,
+      "vol_24h_m": 13.83,
+      "is_washed": false
+    },
+    {
+      "symbol": "BTC",
+      "price": 47060.99,
+      "dist_ema50_pct": -7.93,
+      "vol_std_pct": 2.55,
+      "vol_24h_m": 2211.91,
+      "is_washed": false
+    },
+    {
+      "symbol": "W",
+      "price": 0.0074,
+      "dist_ema50_pct": -7.75,
+      "vol_std_pct": 3.3,
+      "vol_24h_m": 1.1,
+      "is_washed": false
+    },
+    {
+      "symbol": "SOL",
+      "price": 59.34,
+      "dist_ema50_pct": -7.6,
+      "vol_std_pct": 2.65,
+      "vol_24h_m": 273.85,
+      "is_washed": false
+    },
+    {
+      "symbol": "JUP",
+      "price": 0.2012,
+      "dist_ema50_pct": -7.07,
+      "vol_std_pct": 3.47,
+      "vol_24h_m": 1.83,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.083,
-      "dist_ema50_pct": -7.23,
-      "vol_std_pct": 2.53,
-      "vol_24h_m": 3.13,
-      "is_washed": false
-    },
-    {
-      "symbol": "PUMP",
-      "price": 0.00237,
-      "dist_ema50_pct": -5.01,
-      "vol_std_pct": 3.36,
-      "vol_24h_m": 8.23,
-      "is_washed": false
-    },
-    {
-      "symbol": "PYTH",
-      "price": 0.04196,
-      "dist_ema50_pct": -4.77,
-      "vol_std_pct": 3.58,
-      "vol_24h_m": 1.11,
+      "price": 1.084,
+      "dist_ema50_pct": -6.11,
+      "vol_std_pct": 2.43,
+      "vol_24h_m": 2.99,
       "is_washed": false
     }
   ],
@@ -76,92 +82,117 @@
     {
       "account_id": "starter_100",
       "initial_capital_usd": 100.0,
-      "equity_usd": 102.64,
-      "cash_usd": 5.0,
-      "return_pct": 2.64,
-      "exposure_pct": 95.1,
+      "equity_usd": 100.99,
+      "cash_usd": 100.99,
+      "return_pct": 0.99,
+      "exposure_pct": 0.0,
       "max_positions": 2,
-      "open_positions": [
+      "open_positions": [],
+      "closed_trades_count": 2,
+      "win_rate_pct": 50.0,
+      "total_costs_usd": 0.99,
+      "recent_trades": [
         {
-          "account_id": "starter_100",
-          "symbol": "LINK",
-          "entry_ts": 1796428800,
-          "entry_price": 7.421310306883993,
-          "qty": 6.624169328564938,
-          "cost_basis_usd": 49.288224173056435,
-          "stop_price": 6.085474451644875,
-          "entry_fee_usd": 0.12320806043264108,
-          "entry_slippage_usd": 0.14116308124324917,
-          "entry_gas_usd": 0.005
-        },
-        {
+          "id": 2,
           "account_id": "starter_100",
           "symbol": "RENDER",
           "entry_ts": 1796428800,
+          "exit_ts": 1796688000,
+          "hold_hours": 72.0,
           "entry_price": 1.0452485848614375,
+          "exit_price": 1.0814039093995582,
           "qty": 43.618819051948435,
           "cost_basis_usd": 45.71177582694357,
-          "stop_price": 0.8571038395863788,
-          "entry_fee_usd": 0.11426693956735892,
-          "entry_slippage_usd": 0.14169943524593975,
-          "entry_gas_usd": 0.005
+          "net_proceeds_usd": 47.04663754255355,
+          "net_pnl_usd": 1.334861715609975,
+          "return_pct": 0.029201703313026326,
+          "total_costs_usd": 0.4971286845718606,
+          "exit_reason": "hold_complete_72h"
+        },
+        {
+          "id": 1,
+          "account_id": "starter_100",
+          "symbol": "LINK",
+          "entry_ts": 1796428800,
+          "exit_ts": 1796688000,
+          "hold_hours": 72.0,
+          "entry_price": 7.421310306883993,
+          "exit_price": 7.407998887057061,
+          "qty": 6.624169328564938,
+          "cost_basis_usd": 49.288224173056435,
+          "net_proceeds_usd": 48.94415941615236,
+          "net_pnl_usd": -0.3440647569040749,
+          "return_pct": -0.006980668560831595,
+          "total_costs_usd": 0.48979648213249594,
+          "exit_reason": "hold_complete_72h"
         }
-      ],
-      "closed_trades_count": 0,
-      "win_rate_pct": 0.0,
-      "total_costs_usd": 0,
-      "recent_trades": []
+      ]
     },
     {
       "account_id": "scaled_2000",
       "initial_capital_usd": 2000.0,
-      "equity_usd": 2094.62,
-      "cash_usd": 100.0,
-      "return_pct": 4.73,
-      "exposure_pct": 95.2,
+      "equity_usd": 2036.75,
+      "cash_usd": 2036.75,
+      "return_pct": 1.84,
+      "exposure_pct": 0.0,
       "max_positions": 3,
-      "open_positions": [
+      "open_positions": [],
+      "closed_trades_count": 3,
+      "win_rate_pct": 66.7,
+      "total_costs_usd": 22.56,
+      "recent_trades": [
         {
-          "account_id": "scaled_2000",
-          "symbol": "LINK",
-          "entry_ts": 1796428800,
-          "entry_price": 7.424700275016335,
-          "qty": 91.20699498607554,
-          "cost_basis_usd": 678.8868052697028,
-          "stop_price": 6.088254225513395,
-          "entry_fee_usd": 1.697204513174257,
-          "entry_slippage_usd": 2.2528378595694676,
-          "entry_gas_usd": 0.005
-        },
-        {
-          "account_id": "scaled_2000",
-          "symbol": "RENDER",
-          "entry_ts": 1796428800,
-          "entry_price": 1.046432301264413,
-          "qty": 600.1787415956553,
-          "cost_basis_usd": 629.6254729202216,
-          "stop_price": 0.8580744870368188,
-          "entry_fee_usd": 1.574051182300554,
-          "entry_slippage_usd": 2.6601729952482174,
-          "entry_gas_usd": 0.005
-        },
-        {
+          "id": 5,
           "account_id": "scaled_2000",
           "symbol": "SOL",
           "entry_ts": 1796428800,
+          "exit_ts": 1796688000,
+          "hold_hours": 72.0,
           "entry_price": 56.43107655796653,
+          "exit_price": 59.22413944666907,
           "qty": 10.455303194499454,
           "cost_basis_usd": 591.4877218100759,
-          "stop_price": 46.27348277753256,
-          "entry_fee_usd": 1.4787068045251897,
-          "entry_slippage_usd": 1.6841042510662874,
-          "entry_gas_usd": 0.005
+          "net_proceeds_usd": 617.6533185123697,
+          "net_pnl_usd": 26.165596702293783,
+          "return_pct": 0.04423692282609282,
+          "total_costs_usd": 5.932184104819437,
+          "exit_reason": "hold_complete_72h"
+        },
+        {
+          "id": 4,
+          "account_id": "scaled_2000",
+          "symbol": "RENDER",
+          "entry_ts": 1796428800,
+          "exit_ts": 1796688000,
+          "hold_hours": 72.0,
+          "entry_price": 1.046432301264413,
+          "exit_price": 1.0788514116608166,
+          "qty": 600.1787415956553,
+          "cost_basis_usd": 629.6254729202216,
+          "net_proceeds_usd": 645.879923412737,
+          "net_pnl_usd": 16.25445049251539,
+          "return_pct": 0.02581606239202294,
+          "total_costs_usd": 8.953056654502227,
+          "exit_reason": "hold_complete_72h"
+        },
+        {
+          "id": 3,
+          "account_id": "scaled_2000",
+          "symbol": "LINK",
+          "entry_ts": 1796428800,
+          "exit_ts": 1796688000,
+          "hold_hours": 72.0,
+          "entry_price": 7.424700275016335,
+          "exit_price": 7.399760957920315,
+          "qty": 91.20699498607554,
+          "cost_basis_usd": 678.8868052697028,
+          "net_proceeds_usd": 673.2176856857278,
+          "net_pnl_usd": -5.669119583974975,
+          "return_pct": -0.008350610941278779,
+          "total_costs_usd": 7.675673473668594,
+          "exit_reason": "hold_complete_72h"
         }
-      ],
-      "closed_trades_count": 0,
-      "win_rate_pct": 0.0,
-      "total_costs_usd": 0,
-      "recent_trades": []
+      ]
     }
   ]
 }

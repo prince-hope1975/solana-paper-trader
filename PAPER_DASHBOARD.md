@@ -1,8 +1,8 @@
 # Live Paper-Trading Dashboard (`SOL_SYNC_LIQ_SNIPER_V1`)
 
-**Last 4h Candle Scanned (UTC):** `2026-12-07T08:00:00+00:00`  
+**Last 4h Candle Scanned (UTC):** `2026-12-08T00:00:00+00:00`  
 **Status:** `STANDBY (100% USDC CASH)`  
-**Washout Meter:** `[#---------]` **1/18** liquid Solana tokens `<= -15%` below EMA50 (**5.6%** vs **45.0%** trigger)
+**Washout Meter:** `[----------]` **0/15** liquid Solana tokens `<= -15%` below EMA50 (**0.0%** vs **45.0%** trigger)
 
 ---
 
@@ -10,18 +10,12 @@
 
 | Account | Start ($) | Equity ($) | Cash ($) | Return | Exposure | Open Slots | Closed Trades | Win Rate | Total Costs ($) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `starter_100` | $100.00 | **$102.64** | $5.00 | **+2.64%** | 95.1% | 2/2 | 0 | 0.0% | $0.00 |
-| `scaled_2000` | $2000.00 | **$2094.62** | $100.00 | **+4.73%** | 95.2% | 3/3 | 0 | 0.0% | $0.00 |
+| `starter_100` | $100.00 | **$100.99** | $100.99 | **+0.99%** | 0.0% | 0/2 | 2 | 50.0% | $0.99 |
+| `scaled_2000` | $2000.00 | **$2036.75** | $2036.75 | **+1.84%** | 0.0% | 0/3 | 3 | 66.7% | $22.56 |
 
 ## Open Positions
 
-| Account | Symbol | Entry ($) | Current ($) | Unrealized | Hard Stop ($) | Held (hrs / 72h) |
-|---|---|---:|---:|---:|---:|---:|
-| `starter_100` | **LINK** | $7.42131 | $7.609 | +2.53% | $6.08547 | 56.0h / 72h |
-| `starter_100` | **RENDER** | $1.04525 | $1.083 | +3.61% | $0.857104 | 56.0h / 72h |
-| `scaled_2000` | **LINK** | $7.4247 | $7.609 | +2.48% | $6.08825 | 56.0h / 72h |
-| `scaled_2000` | **RENDER** | $1.04643 | $1.083 | +3.49% | $0.858074 | 56.0h / 72h |
-| `scaled_2000` | **SOL** | $56.4311 | $62.23 | +10.28% | $46.2735 | 56.0h / 72h |
+No open positions. Capital is sitting safely in USDC cash waiting for the next synchronized ecosystem washout.
 
 ## Live Equity Curve
 
@@ -31,18 +25,24 @@
 
 | Symbol | Price ($) | Dist vs EMA50 | 4h Vol Std | 24h Vol ($M) | Washed (`<= -15%`) |
 |---|---:|---:|---:|---:|:---:|
-| **JTO** | $0.1592 | -17.32% | 3.57% | $1.29M | YES |
-| **VIRTUAL** | $0.2702 | -12.81% | 3.21% | $1.68M | no |
-| **PENGU** | $0.003506 | -9.67% | 2.95% | $3.42M | no |
-| **BTC** | $47599.3 | -8.03% | 2.62% | $2401.15M | no |
-| **LINK** | $7.609 | -7.36% | 2.40% | $18.20M | no |
-| **RENDER** | $1.083 | -7.23% | 2.53% | $3.13M | no |
-| **PUMP** | $0.00237 | -5.01% | 3.36% | $8.23M | no |
-| **PYTH** | $0.04196 | -4.77% | 3.58% | $1.11M | no |
+| **VIRTUAL** | $0.265 | -12.65% | 3.12% | $1.31M | no |
+| **PENGU** | $0.00339 | -11.14% | 2.85% | $2.22M | no |
+| **LINK** | $7.422 | -8.39% | 2.33% | $13.83M | no |
+| **BTC** | $47061 | -7.93% | 2.55% | $2211.91M | no |
+| **W** | $0.0074 | -7.75% | 3.30% | $1.10M | no |
+| **SOL** | $59.34 | -7.60% | 2.65% | $273.85M | no |
+| **JUP** | $0.2012 | -7.07% | 3.47% | $1.83M | no |
+| **RENDER** | $1.084 | -6.11% | 2.43% | $2.99M | no |
 
 ## Recent Closed Trades
 
-No closed paper trades yet. Check back after the next synchronized market washout.
+| Exit UTC | Account | Symbol | Hold | Entry ($) | Exit ($) | Net PnL ($) | Return | Reason |
+|---|---|---|---:|---:|---:|---:|---:|---|
+| 2026-12-08 00:00 | `starter_100` | **RENDER** | 72.0h | $1.04525 | $1.0814 | $+1.33 | +2.92% | `hold_complete_72h` |
+| 2026-12-08 00:00 | `starter_100` | **LINK** | 72.0h | $7.42131 | $7.408 | $-0.34 | -0.70% | `hold_complete_72h` |
+| 2026-12-08 00:00 | `scaled_2000` | **SOL** | 72.0h | $56.4311 | $59.2241 | $+26.17 | +4.42% | `hold_complete_72h` |
+| 2026-12-08 00:00 | `scaled_2000` | **RENDER** | 72.0h | $1.04643 | $1.07885 | $+16.25 | +2.58% | `hold_complete_72h` |
+| 2026-12-08 00:00 | `scaled_2000` | **LINK** | 72.0h | $7.4247 | $7.39976 | $-5.67 | -0.84% | `hold_complete_72h` |
 
 ---
 *Updated automatically every 4 hours via GitHub Actions (`SOL_SYNC_LIQ_SNIPER_V1`). Simulated paper money only.*
