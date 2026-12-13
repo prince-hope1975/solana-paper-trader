@@ -1,74 +1,74 @@
 {
-  "timestamp_utc": "2026-12-12T20:00:00+00:00",
-  "eligible_tokens": 11,
-  "washed_tokens": 0,
-  "washed_breadth_pct": 0.0,
+  "timestamp_utc": "2026-12-13T08:00:00+00:00",
+  "eligible_tokens": 13,
+  "washed_tokens": 1,
+  "washed_breadth_pct": 7.7,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
   "closest_candidates": [
     {
+      "symbol": "ACT",
+      "price": 0.00884,
+      "dist_ema50_pct": -19.74,
+      "vol_std_pct": 4.57,
+      "vol_24h_m": 1.93,
+      "is_washed": true
+    },
+    {
       "symbol": "PENGU",
-      "price": 0.003201,
-      "dist_ema50_pct": -7.08,
-      "vol_std_pct": 1.59,
-      "vol_24h_m": 1.23,
+      "price": 0.003238,
+      "dist_ema50_pct": -5.41,
+      "vol_std_pct": 1.62,
+      "vol_24h_m": 1.39,
       "is_washed": false
     },
     {
       "symbol": "RAY",
-      "price": 1.0996,
-      "dist_ema50_pct": -6.7,
-      "vol_std_pct": 2.34,
+      "price": 1.1104,
+      "dist_ema50_pct": -5.2,
+      "vol_std_pct": 1.39,
       "vol_24h_m": 1.13,
       "is_washed": false
     },
     {
       "symbol": "SOL",
-      "price": 57.11,
-      "dist_ema50_pct": -5.42,
-      "vol_std_pct": 1.62,
-      "vol_24h_m": 134.66,
+      "price": 57.48,
+      "dist_ema50_pct": -4.34,
+      "vol_std_pct": 1.48,
+      "vol_24h_m": 124.83,
       "is_washed": false
     },
     {
       "symbol": "LINK",
-      "price": 7.128,
-      "dist_ema50_pct": -5.19,
-      "vol_std_pct": 1.48,
-      "vol_24h_m": 7.55,
+      "price": 7.217,
+      "dist_ema50_pct": -3.58,
+      "vol_std_pct": 1.45,
+      "vol_24h_m": 6.88,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.053,
-      "dist_ema50_pct": -4.28,
-      "vol_std_pct": 1.35,
-      "vol_24h_m": 1.31,
+      "price": 1.058,
+      "dist_ema50_pct": -3.43,
+      "vol_std_pct": 1.18,
+      "vol_24h_m": 1.39,
+      "is_washed": false
+    },
+    {
+      "symbol": "AUDIO",
+      "price": 0.00834,
+      "dist_ema50_pct": -2.85,
+      "vol_std_pct": 0.99,
+      "vol_24h_m": 1.01,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 47625.38,
-      "dist_ema50_pct": -2.31,
-      "vol_std_pct": 1.49,
-      "vol_24h_m": 769.03,
-      "is_washed": false
-    },
-    {
-      "symbol": "PUMP",
-      "price": 0.002358,
-      "dist_ema50_pct": -2.18,
-      "vol_std_pct": 1.84,
-      "vol_24h_m": 4.38,
-      "is_washed": false
-    },
-    {
-      "symbol": "TRUMP",
-      "price": 0.741,
-      "dist_ema50_pct": -1.74,
-      "vol_std_pct": 1.68,
-      "vol_24h_m": 4.17,
+      "price": 47682.11,
+      "dist_ema50_pct": -2.05,
+      "vol_std_pct": 1.47,
+      "vol_24h_m": 757.25,
       "is_washed": false
     }
   ],
