@@ -1,74 +1,74 @@
 {
-  "timestamp_utc": "2026-12-14T00:00:00+00:00",
-  "eligible_tokens": 12,
-  "washed_tokens": 0,
-  "washed_breadth_pct": 0.0,
+  "timestamp_utc": "2026-12-15T00:00:00+00:00",
+  "eligible_tokens": 15,
+  "washed_tokens": 1,
+  "washed_breadth_pct": 6.7,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
   "closest_candidates": [
     {
+      "symbol": "ACT",
+      "price": 0.00689,
+      "dist_ema50_pct": -32.82,
+      "vol_std_pct": 7.44,
+      "vol_24h_m": 5.69,
+      "is_washed": true
+    },
+    {
       "symbol": "PENGU",
-      "price": 0.003238,
-      "dist_ema50_pct": -4.63,
-      "vol_std_pct": 1.56,
-      "vol_24h_m": 1.49,
+      "price": 0.002996,
+      "dist_ema50_pct": -10.14,
+      "vol_std_pct": 1.67,
+      "vol_24h_m": 2.56,
       "is_washed": false
     },
     {
-      "symbol": "SOL",
-      "price": 57.69,
-      "dist_ema50_pct": -3.42,
-      "vol_std_pct": 1.39,
-      "vol_24h_m": 122.58,
-      "is_washed": false
-    },
-    {
-      "symbol": "TNSR",
-      "price": 0.015,
-      "dist_ema50_pct": -2.87,
-      "vol_std_pct": 2.94,
-      "vol_24h_m": 3.31,
-      "is_washed": false
-    },
-    {
-      "symbol": "LINK",
-      "price": 7.24,
-      "dist_ema50_pct": -2.79,
-      "vol_std_pct": 1.36,
-      "vol_24h_m": 5.3,
+      "symbol": "WIF",
+      "price": 0.1046,
+      "dist_ema50_pct": -10.04,
+      "vol_std_pct": 1.29,
+      "vol_24h_m": 1.06,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.063,
-      "dist_ema50_pct": -2.49,
-      "vol_std_pct": 1.13,
-      "vol_24h_m": 1.44,
-      "is_washed": false
-    },
-    {
-      "symbol": "BTC",
-      "price": 47364.02,
-      "dist_ema50_pct": -2.41,
-      "vol_std_pct": 1.37,
-      "vol_24h_m": 858.27,
-      "is_washed": false
-    },
-    {
-      "symbol": "ETH",
-      "price": 1471.73,
-      "dist_ema50_pct": -0.42,
-      "vol_std_pct": 1.42,
-      "vol_24h_m": 404.94,
+      "price": 0.97,
+      "dist_ema50_pct": -9.82,
+      "vol_std_pct": 1.24,
+      "vol_24h_m": 2.84,
       "is_washed": false
     },
     {
       "symbol": "JUP",
-      "price": 0.2024,
-      "dist_ema50_pct": -0.39,
-      "vol_std_pct": 1.95,
-      "vol_24h_m": 1.2,
+      "price": 0.1815,
+      "dist_ema50_pct": -9.71,
+      "vol_std_pct": 1.97,
+      "vol_24h_m": 1.55,
+      "is_washed": false
+    },
+    {
+      "symbol": "RAY",
+      "price": 1.0384,
+      "dist_ema50_pct": -9.26,
+      "vol_std_pct": 1.36,
+      "vol_24h_m": 1.36,
+      "is_washed": false
+    },
+    {
+      "symbol": "TNSR",
+      "price": 0.0138,
+      "dist_ema50_pct": -9.03,
+      "vol_std_pct": 3.1,
+      "vol_24h_m": 1.41,
+      "is_washed": false
+    },
+    {
+      "symbol": "VIRTUAL",
+      "price": 0.2466,
+      "dist_ema50_pct": -8.4,
+      "vol_std_pct": 1.52,
+      "vol_24h_m": 1.05,
       "is_washed": false
     }
   ],
