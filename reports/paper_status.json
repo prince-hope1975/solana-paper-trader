@@ -1,74 +1,74 @@
 {
-  "timestamp_utc": "2026-12-15T00:00:00+00:00",
-  "eligible_tokens": 15,
-  "washed_tokens": 1,
-  "washed_breadth_pct": 6.7,
+  "timestamp_utc": "2026-12-15T20:00:00+00:00",
+  "eligible_tokens": 18,
+  "washed_tokens": 2,
+  "washed_breadth_pct": 11.1,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
   "closest_candidates": [
     {
-      "symbol": "ACT",
-      "price": 0.00689,
-      "dist_ema50_pct": -32.82,
-      "vol_std_pct": 7.44,
-      "vol_24h_m": 5.69,
+      "symbol": "PNUT",
+      "price": 0.014,
+      "dist_ema50_pct": -36.62,
+      "vol_std_pct": 4.18,
+      "vol_24h_m": 4.13,
       "is_washed": true
     },
     {
-      "symbol": "PENGU",
-      "price": 0.002996,
-      "dist_ema50_pct": -10.14,
-      "vol_std_pct": 1.67,
-      "vol_24h_m": 2.56,
-      "is_washed": false
+      "symbol": "ACT",
+      "price": 0.00769,
+      "dist_ema50_pct": -21.13,
+      "vol_std_pct": 7.2,
+      "vol_24h_m": 3.37,
+      "is_washed": true
     },
     {
       "symbol": "WIF",
-      "price": 0.1046,
-      "dist_ema50_pct": -10.04,
-      "vol_std_pct": 1.29,
-      "vol_24h_m": 1.06,
+      "price": 0.0994,
+      "dist_ema50_pct": -12.39,
+      "vol_std_pct": 1.43,
+      "vol_24h_m": 2.94,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 0.97,
-      "dist_ema50_pct": -9.82,
-      "vol_std_pct": 1.24,
-      "vol_24h_m": 2.84,
+      "price": 0.962,
+      "dist_ema50_pct": -9.04,
+      "vol_std_pct": 1.25,
+      "vol_24h_m": 3.07,
       "is_washed": false
     },
     {
       "symbol": "JUP",
-      "price": 0.1815,
-      "dist_ema50_pct": -9.71,
+      "price": 0.181,
+      "dist_ema50_pct": -8.45,
       "vol_std_pct": 1.97,
-      "vol_24h_m": 1.55,
+      "vol_24h_m": 2.48,
+      "is_washed": false
+    },
+    {
+      "symbol": "PENGU",
+      "price": 0.003038,
+      "dist_ema50_pct": -7.38,
+      "vol_std_pct": 1.72,
+      "vol_24h_m": 2.71,
+      "is_washed": false
+    },
+    {
+      "symbol": "JTO",
+      "price": 0.1484,
+      "dist_ema50_pct": -6.81,
+      "vol_std_pct": 2.53,
+      "vol_24h_m": 1.06,
       "is_washed": false
     },
     {
       "symbol": "RAY",
-      "price": 1.0384,
-      "dist_ema50_pct": -9.26,
-      "vol_std_pct": 1.36,
-      "vol_24h_m": 1.36,
-      "is_washed": false
-    },
-    {
-      "symbol": "TNSR",
-      "price": 0.0138,
-      "dist_ema50_pct": -9.03,
-      "vol_std_pct": 3.1,
-      "vol_24h_m": 1.41,
-      "is_washed": false
-    },
-    {
-      "symbol": "VIRTUAL",
-      "price": 0.2466,
-      "dist_ema50_pct": -8.4,
-      "vol_std_pct": 1.52,
-      "vol_24h_m": 1.05,
+      "price": 1.0522,
+      "dist_ema50_pct": -6.74,
+      "vol_std_pct": 1.26,
+      "vol_24h_m": 1.76,
       "is_washed": false
     }
   ],
