@@ -16,13 +16,13 @@
 <text x="66" y="68.0" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">5.4%</text>
 <line x1="76" y1="235.0" x2="930" y2="235.0" stroke="#475569" stroke-width="1.2"/>
 <text x="76.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
-<text x="259.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-04</text>
-<text x="411.5" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-06</text>
-<text x="594.5" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-09</text>
-<text x="747.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-13</text>
+<text x="252.7" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-04</text>
+<text x="429.4" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-06</text>
+<text x="576.6" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-09</text>
+<text x="753.3" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-14</text>
 <text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-17</text>
-<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,235.0 106.5,235.0 137.0,235.0 167.5,235.0 198.0,235.0 228.5,235.0 259.0,235.0 289.5,251.7 320.0,195.4 350.5,356.3 381.0,277.9 411.5,158.4 442.0,197.4 472.5,151.6 503.0,203.7 533.5,203.7 564.0,203.7 594.5,203.7 625.0,203.7 655.5,203.7 686.0,203.7 716.5,203.7 747.0,203.7 777.5,203.7 808.0,203.7 838.5,203.7 869.0,203.7 899.5,203.7 930.0,203.7"/>
-<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,235.0 106.5,235.0 137.0,235.0 167.5,235.0 198.0,235.0 228.5,235.0 259.0,235.0 289.5,252.9 320.0,188.9 350.5,325.6 381.0,222.8 411.5,98.6 442.0,134.2 472.5,85.7 503.0,177.0 533.5,177.0 564.0,177.0 594.5,177.0 625.0,177.0 655.5,177.0 686.0,177.0 716.5,177.0 747.0,177.0 777.5,177.0 808.0,177.0 838.5,177.0 869.0,177.0 899.5,177.0 930.0,177.0"/>
+<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,235.0 105.4,235.0 134.9,235.0 164.3,235.0 193.8,235.0 223.2,235.0 252.7,235.0 282.1,251.7 311.6,195.4 341.0,356.3 370.5,277.9 399.9,158.4 429.4,197.4 458.8,151.6 488.3,203.7 517.7,203.7 547.2,203.7 576.6,203.7 606.1,203.7 635.5,203.7 665.0,203.7 694.4,203.7 723.9,203.7 753.3,203.7 782.8,203.7 812.2,203.7 841.7,203.7 871.1,203.7 900.6,203.7 930.0,203.7"/>
+<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,235.0 105.4,235.0 134.9,235.0 164.3,235.0 193.8,235.0 223.2,235.0 252.7,235.0 282.1,252.9 311.6,188.9 341.0,325.6 370.5,222.8 399.9,98.6 429.4,134.2 458.8,85.7 488.3,177.0 517.7,177.0 547.2,177.0 576.6,177.0 606.1,177.0 635.5,177.0 665.0,177.0 694.4,177.0 723.9,177.0 753.3,177.0 782.8,177.0 812.2,177.0 841.7,177.0 871.1,177.0 900.6,177.0 930.0,177.0"/>
 <rect x="76" y="415" width="12" height="10" fill="#22c55e" rx="2"/>
 <text x="93" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">starter_100 (+1.0%)</text>
 <rect x="237" y="415" width="12" height="10" fill="#38bdf8" rx="2"/>
