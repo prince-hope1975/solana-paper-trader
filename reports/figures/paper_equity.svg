@@ -16,13 +16,13 @@
 <text x="66" y="68.0" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">5.4%</text>
 <line x1="76" y1="235.0" x2="930" y2="235.0" stroke="#475569" stroke-width="1.2"/>
 <text x="76.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-02</text>
-<text x="257.2" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-05</text>
-<text x="412.4" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-07</text>
-<text x="593.6" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-12</text>
-<text x="748.8" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-16</text>
-<text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-18</text>
-<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,235.0 101.9,235.0 127.8,235.0 153.6,235.0 179.5,235.0 205.4,235.0 231.3,235.0 257.2,251.7 283.0,195.4 308.9,356.3 334.8,277.9 360.7,158.4 386.5,197.4 412.4,151.6 438.3,203.7 464.2,203.7 490.1,203.7 515.9,203.7 541.8,203.7 567.7,203.7 593.6,203.7 619.5,203.7 645.3,203.7 671.2,203.7 697.1,203.7 723.0,203.7 748.8,203.7 774.7,203.7 800.6,203.7 826.5,203.7 852.4,203.7 878.2,203.7 904.1,203.7 930.0,203.7"/>
-<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,235.0 101.9,235.0 127.8,235.0 153.6,235.0 179.5,235.0 205.4,235.0 231.3,235.0 257.2,252.9 283.0,188.9 308.9,325.6 334.8,222.8 360.7,98.6 386.5,134.2 412.4,85.7 438.3,177.0 464.2,177.0 490.1,177.0 515.9,177.0 541.8,177.0 567.7,177.0 593.6,177.0 619.5,177.0 645.3,177.0 671.2,177.0 697.1,177.0 723.0,177.0 748.8,177.0 774.7,177.0 800.6,177.0 826.5,177.0 852.4,177.0 878.2,177.0 904.1,177.0 930.0,177.0"/>
+<text x="251.8" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-05</text>
+<text x="427.6" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-08</text>
+<text x="578.4" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-12</text>
+<text x="754.2" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-16</text>
+<text x="930.0" y="398" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">2026-12-19</text>
+<polyline fill="none" stroke="#22c55e" stroke-width="2.4" opacity="1.0" points="76.0,235.0 101.1,235.0 126.2,235.0 151.4,235.0 176.5,235.0 201.6,235.0 226.7,235.0 251.8,251.7 276.9,195.4 302.1,356.3 327.2,277.9 352.3,158.4 377.4,197.4 402.5,151.6 427.6,203.7 452.8,203.7 477.9,203.7 503.0,203.7 528.1,203.7 553.2,203.7 578.4,203.7 603.5,203.7 628.6,203.7 653.7,203.7 678.8,203.7 703.9,203.7 729.1,203.7 754.2,203.7 779.3,203.7 804.4,203.7 829.5,203.7 854.6,203.7 879.8,203.7 904.9,203.7 930.0,203.7"/>
+<polyline fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.85" points="76.0,235.0 101.1,235.0 126.2,235.0 151.4,235.0 176.5,235.0 201.6,235.0 226.7,235.0 251.8,252.9 276.9,188.9 302.1,325.6 327.2,222.8 352.3,98.6 377.4,134.2 402.5,85.7 427.6,177.0 452.8,177.0 477.9,177.0 503.0,177.0 528.1,177.0 553.2,177.0 578.4,177.0 603.5,177.0 628.6,177.0 653.7,177.0 678.8,177.0 703.9,177.0 729.1,177.0 754.2,177.0 779.3,177.0 804.4,177.0 829.5,177.0 854.6,177.0 879.8,177.0 904.9,177.0 930.0,177.0"/>
 <rect x="76" y="415" width="12" height="10" fill="#22c55e" rx="2"/>
 <text x="93" y="424" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">starter_100 (+1.0%)</text>
 <rect x="237" y="415" width="12" height="10" fill="#38bdf8" rx="2"/>
