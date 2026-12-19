@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-19T00:00:00+00:00",
+  "timestamp_utc": "2026-12-19T08:00:00+00:00",
   "eligible_tokens": 16,
   "washed_tokens": 1,
   "washed_breadth_pct": 6.2,
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "BTC",
-      "price": 46934.93,
-      "dist_ema50_pct": 1.55,
+      "price": 47230.51,
+      "dist_ema50_pct": 2.01,
       "vol_std_pct": 1.38,
-      "vol_24h_m": 1287.75,
+      "vol_24h_m": 1243.68,
       "is_washed": false
     },
     {
       "symbol": "TRUMP",
-      "price": 0.788,
-      "dist_ema50_pct": 2.4,
-      "vol_std_pct": 2.46,
-      "vol_24h_m": 8.25,
-      "is_washed": false
-    },
-    {
-      "symbol": "PYTH",
-      "price": 0.04265,
-      "dist_ema50_pct": 3.5,
-      "vol_std_pct": 1.83,
-      "vol_24h_m": 1.33,
-      "is_washed": false
-    },
-    {
-      "symbol": "RENDER",
-      "price": 1.078,
-      "dist_ema50_pct": 3.54,
-      "vol_std_pct": 1.45,
-      "vol_24h_m": 2.79,
-      "is_washed": false
-    },
-    {
-      "symbol": "SOL",
-      "price": 59.85,
-      "dist_ema50_pct": 4.42,
-      "vol_std_pct": 1.38,
-      "vol_24h_m": 215.8,
-      "is_washed": false
-    },
-    {
-      "symbol": "JUP",
-      "price": 0.205,
-      "dist_ema50_pct": 5.12,
-      "vol_std_pct": 2.01,
-      "vol_24h_m": 1.04,
+      "price": 0.79,
+      "dist_ema50_pct": 2.45,
+      "vol_std_pct": 2.43,
+      "vol_24h_m": 7.56,
       "is_washed": false
     },
     {
       "symbol": "PENGU",
-      "price": 0.00344,
-      "dist_ema50_pct": 5.39,
+      "price": 0.003416,
+      "dist_ema50_pct": 4.24,
       "vol_std_pct": 1.51,
-      "vol_24h_m": 1.55,
+      "vol_24h_m": 1.62,
+      "is_washed": false
+    },
+    {
+      "symbol": "RENDER",
+      "price": 1.092,
+      "dist_ema50_pct": 4.47,
+      "vol_std_pct": 1.48,
+      "vol_24h_m": 2.42,
+      "is_washed": false
+    },
+    {
+      "symbol": "IO",
+      "price": 0.0752,
+      "dist_ema50_pct": 4.62,
+      "vol_std_pct": 1.83,
+      "vol_24h_m": 1.05,
+      "is_washed": false
+    },
+    {
+      "symbol": "JUP",
+      "price": 0.2051,
+      "dist_ema50_pct": 4.74,
+      "vol_std_pct": 2.01,
+      "vol_24h_m": 1.11,
+      "is_washed": false
+    },
+    {
+      "symbol": "SOL",
+      "price": 60.52,
+      "dist_ema50_pct": 5.16,
+      "vol_std_pct": 1.38,
+      "vol_24h_m": 242.88,
       "is_washed": false
     }
   ],
