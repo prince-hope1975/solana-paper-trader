@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-20T00:00:00+00:00",
-  "eligible_tokens": 11,
+  "timestamp_utc": "2026-12-20T08:00:00+00:00",
+  "eligible_tokens": 10,
   "washed_tokens": 1,
-  "washed_breadth_pct": 9.1,
+  "washed_breadth_pct": 10.0,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "TRUMP",
-      "price": 0.76,
-      "dist_ema50_pct": -1.55,
-      "vol_std_pct": 2.46,
-      "vol_24h_m": 4.26,
+      "price": 0.753,
+      "dist_ema50_pct": -2.29,
+      "vol_std_pct": 2.44,
+      "vol_24h_m": 3.35,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 46503.28,
-      "dist_ema50_pct": 0.24,
-      "vol_std_pct": 1.38,
-      "vol_24h_m": 609.49,
-      "is_washed": false
-    },
-    {
-      "symbol": "PENGU",
-      "price": 0.003379,
-      "dist_ema50_pct": 2.53,
-      "vol_std_pct": 1.54,
-      "vol_24h_m": 1.11,
-      "is_washed": false
-    },
-    {
-      "symbol": "SOL",
-      "price": 59.47,
-      "dist_ema50_pct": 2.69,
-      "vol_std_pct": 1.39,
-      "vol_24h_m": 136.58,
+      "price": 46505.68,
+      "dist_ema50_pct": 0.23,
+      "vol_std_pct": 1.33,
+      "vol_24h_m": 546.53,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.082,
-      "dist_ema50_pct": 2.87,
-      "vol_std_pct": 1.53,
-      "vol_24h_m": 1.49,
+      "price": 1.071,
+      "dist_ema50_pct": 1.65,
+      "vol_std_pct": 1.52,
+      "vol_24h_m": 1.16,
       "is_washed": false
     },
     {
-      "symbol": "LINK",
-      "price": 7.856,
-      "dist_ema50_pct": 4.76,
-      "vol_std_pct": 1.55,
-      "vol_24h_m": 7.73,
+      "symbol": "SOL",
+      "price": 59.9,
+      "dist_ema50_pct": 3.18,
+      "vol_std_pct": 1.37,
+      "vol_24h_m": 100.76,
+      "is_washed": false
+    },
+    {
+      "symbol": "PYTH",
+      "price": 0.04408,
+      "dist_ema50_pct": 4.75,
+      "vol_std_pct": 1.78,
+      "vol_24h_m": 1.17,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1547.91,
-      "dist_ema50_pct": 5.18,
-      "vol_std_pct": 1.81,
-      "vol_24h_m": 357.83,
+      "price": 1552.39,
+      "dist_ema50_pct": 5.05,
+      "vol_std_pct": 1.79,
+      "vol_24h_m": 275.52,
+      "is_washed": false
+    },
+    {
+      "symbol": "LINK",
+      "price": 7.931,
+      "dist_ema50_pct": 5.31,
+      "vol_std_pct": 1.54,
+      "vol_24h_m": 6.09,
       "is_washed": false
     }
   ],
