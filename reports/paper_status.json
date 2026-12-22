@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-22T04:00:00+00:00",
-  "eligible_tokens": 10,
+  "timestamp_utc": "2026-12-22T12:00:00+00:00",
+  "eligible_tokens": 11,
   "washed_tokens": 1,
-  "washed_breadth_pct": 10.0,
+  "washed_breadth_pct": 9.1,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -16,59 +16,59 @@
       "is_washed": true
     },
     {
-      "symbol": "JTO",
-      "price": 0.1374,
-      "dist_ema50_pct": -8.85,
-      "vol_std_pct": 1.78,
-      "vol_24h_m": 1.01,
-      "is_washed": false
-    },
-    {
-      "symbol": "TRUMP",
-      "price": 0.705,
-      "dist_ema50_pct": -6.89,
-      "vol_std_pct": 1.84,
-      "vol_24h_m": 4.27,
-      "is_washed": false
-    },
-    {
       "symbol": "PENGU",
-      "price": 0.003087,
-      "dist_ema50_pct": -5.54,
-      "vol_std_pct": 1.44,
-      "vol_24h_m": 1.39,
+      "price": 0.00306,
+      "dist_ema50_pct": -5.97,
+      "vol_std_pct": 1.43,
+      "vol_24h_m": 1.5,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 0.987,
-      "dist_ema50_pct": -5.47,
-      "vol_std_pct": 1.49,
-      "vol_24h_m": 1.57,
+      "price": 0.984,
+      "dist_ema50_pct": -5.34,
+      "vol_std_pct": 1.46,
+      "vol_24h_m": 1.8,
+      "is_washed": false
+    },
+    {
+      "symbol": "TRUMP",
+      "price": 0.716,
+      "dist_ema50_pct": -5.05,
+      "vol_std_pct": 1.76,
+      "vol_24h_m": 3.91,
+      "is_washed": false
+    },
+    {
+      "symbol": "PUMP",
+      "price": 0.002523,
+      "dist_ema50_pct": -3.83,
+      "vol_std_pct": 2.07,
+      "vol_24h_m": 4.33,
+      "is_washed": false
+    },
+    {
+      "symbol": "JUP",
+      "price": 0.1877,
+      "dist_ema50_pct": -3.25,
+      "vol_std_pct": 1.44,
+      "vol_24h_m": 1.03,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 44956.43,
-      "dist_ema50_pct": -2.51,
-      "vol_std_pct": 1.36,
-      "vol_24h_m": 1058.82,
-      "is_washed": false
-    },
-    {
-      "symbol": "ETH",
-      "price": 1452.9,
-      "dist_ema50_pct": -2.27,
-      "vol_std_pct": 1.81,
-      "vol_24h_m": 473.25,
+      "price": 45562.22,
+      "dist_ema50_pct": -1.09,
+      "vol_std_pct": 1.29,
+      "vol_24h_m": 1010.07,
       "is_washed": false
     },
     {
       "symbol": "SOL",
-      "price": 57.02,
-      "dist_ema50_pct": -2.01,
-      "vol_std_pct": 1.42,
-      "vol_24h_m": 147.23,
+      "price": 57.65,
+      "dist_ema50_pct": -0.84,
+      "vol_std_pct": 1.41,
+      "vol_24h_m": 166.87,
       "is_washed": false
     }
   ],
