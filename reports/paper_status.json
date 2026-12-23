@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-22T12:00:00+00:00",
-  "eligible_tokens": 11,
+  "timestamp_utc": "2026-12-22T20:00:00+00:00",
+  "eligible_tokens": 14,
   "washed_tokens": 1,
-  "washed_breadth_pct": 9.1,
+  "washed_breadth_pct": 7.1,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -16,59 +16,59 @@
       "is_washed": true
     },
     {
+      "symbol": "W",
+      "price": 0.0064,
+      "dist_ema50_pct": -2.39,
+      "vol_std_pct": 1.73,
+      "vol_24h_m": 1.38,
+      "is_washed": false
+    },
+    {
       "symbol": "PENGU",
-      "price": 0.00306,
-      "dist_ema50_pct": -5.97,
-      "vol_std_pct": 1.43,
-      "vol_24h_m": 1.5,
+      "price": 0.003234,
+      "dist_ema50_pct": -0.4,
+      "vol_std_pct": 1.56,
+      "vol_24h_m": 1.88,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 0.984,
-      "dist_ema50_pct": -5.34,
-      "vol_std_pct": 1.46,
-      "vol_24h_m": 1.8,
-      "is_washed": false
-    },
-    {
-      "symbol": "TRUMP",
-      "price": 0.716,
-      "dist_ema50_pct": -5.05,
-      "vol_std_pct": 1.76,
-      "vol_24h_m": 3.91,
+      "price": 1.034,
+      "dist_ema50_pct": -0.34,
+      "vol_std_pct": 1.56,
+      "vol_24h_m": 2.7,
       "is_washed": false
     },
     {
       "symbol": "PUMP",
-      "price": 0.002523,
-      "dist_ema50_pct": -3.83,
-      "vol_std_pct": 2.07,
-      "vol_24h_m": 4.33,
+      "price": 0.002629,
+      "dist_ema50_pct": 0.36,
+      "vol_std_pct": 2.08,
+      "vol_24h_m": 8.93,
+      "is_washed": false
+    },
+    {
+      "symbol": "TRUMP",
+      "price": 0.761,
+      "dist_ema50_pct": 1.05,
+      "vol_std_pct": 1.9,
+      "vol_24h_m": 5.23,
       "is_washed": false
     },
     {
       "symbol": "JUP",
-      "price": 0.1877,
-      "dist_ema50_pct": -3.25,
-      "vol_std_pct": 1.44,
-      "vol_24h_m": 1.03,
+      "price": 0.1983,
+      "dist_ema50_pct": 2.23,
+      "vol_std_pct": 1.61,
+      "vol_24h_m": 1.25,
       "is_washed": false
     },
     {
-      "symbol": "BTC",
-      "price": 45562.22,
-      "dist_ema50_pct": -1.09,
-      "vol_std_pct": 1.29,
-      "vol_24h_m": 1010.07,
-      "is_washed": false
-    },
-    {
-      "symbol": "SOL",
-      "price": 57.65,
-      "dist_ema50_pct": -0.84,
-      "vol_std_pct": 1.41,
-      "vol_24h_m": 166.87,
+      "symbol": "BONK",
+      "price": 2e-06,
+      "dist_ema50_pct": 2.52,
+      "vol_std_pct": 1.45,
+      "vol_24h_m": 1.58,
       "is_washed": false
     }
   ],
