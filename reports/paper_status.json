@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-22T20:00:00+00:00",
-  "eligible_tokens": 14,
+  "timestamp_utc": "2026-12-23T04:00:00+00:00",
+  "eligible_tokens": 15,
   "washed_tokens": 1,
-  "washed_breadth_pct": 7.1,
+  "washed_breadth_pct": 6.7,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "W",
-      "price": 0.0064,
-      "dist_ema50_pct": -2.39,
-      "vol_std_pct": 1.73,
-      "vol_24h_m": 1.38,
+      "price": 0.00627,
+      "dist_ema50_pct": -4.01,
+      "vol_std_pct": 1.71,
+      "vol_24h_m": 1.27,
       "is_washed": false
     },
     {
       "symbol": "PENGU",
-      "price": 0.003234,
-      "dist_ema50_pct": -0.4,
-      "vol_std_pct": 1.56,
-      "vol_24h_m": 1.88,
+      "price": 0.003153,
+      "dist_ema50_pct": -2.65,
+      "vol_std_pct": 1.6,
+      "vol_24h_m": 1.75,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.034,
-      "dist_ema50_pct": -0.34,
-      "vol_std_pct": 1.56,
-      "vol_24h_m": 2.7,
+      "price": 1.011,
+      "dist_ema50_pct": -2.33,
+      "vol_std_pct": 1.58,
+      "vol_24h_m": 2.91,
       "is_washed": false
     },
     {
       "symbol": "PUMP",
-      "price": 0.002629,
-      "dist_ema50_pct": 0.36,
-      "vol_std_pct": 2.08,
-      "vol_24h_m": 8.93,
-      "is_washed": false
-    },
-    {
-      "symbol": "TRUMP",
-      "price": 0.761,
-      "dist_ema50_pct": 1.05,
-      "vol_std_pct": 1.9,
-      "vol_24h_m": 5.23,
+      "price": 0.002575,
+      "dist_ema50_pct": -1.51,
+      "vol_std_pct": 2.18,
+      "vol_24h_m": 11.3,
       "is_washed": false
     },
     {
       "symbol": "JUP",
-      "price": 0.1983,
-      "dist_ema50_pct": 2.23,
-      "vol_std_pct": 1.61,
-      "vol_24h_m": 1.25,
+      "price": 0.1914,
+      "dist_ema50_pct": -1.21,
+      "vol_std_pct": 1.7,
+      "vol_24h_m": 1.18,
+      "is_washed": false
+    },
+    {
+      "symbol": "LAYER",
+      "price": 0.0341,
+      "dist_ema50_pct": -0.92,
+      "vol_std_pct": 1.85,
+      "vol_24h_m": 4.53,
       "is_washed": false
     },
     {
       "symbol": "BONK",
       "price": 2e-06,
-      "dist_ema50_pct": 2.52,
-      "vol_std_pct": 1.45,
-      "vol_24h_m": 1.58,
+      "dist_ema50_pct": -0.52,
+      "vol_std_pct": 1.51,
+      "vol_24h_m": 1.74,
       "is_washed": false
     }
   ],
