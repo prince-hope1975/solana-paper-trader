@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-23T04:00:00+00:00",
+  "timestamp_utc": "2026-12-23T12:00:00+00:00",
   "eligible_tokens": 15,
   "washed_tokens": 1,
   "washed_breadth_pct": 6.7,
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "W",
-      "price": 0.00627,
-      "dist_ema50_pct": -4.01,
-      "vol_std_pct": 1.71,
-      "vol_24h_m": 1.27,
-      "is_washed": false
-    },
-    {
-      "symbol": "PENGU",
-      "price": 0.003153,
-      "dist_ema50_pct": -2.65,
-      "vol_std_pct": 1.6,
-      "vol_24h_m": 1.75,
+      "price": 0.00611,
+      "dist_ema50_pct": -6.02,
+      "vol_std_pct": 1.68,
+      "vol_24h_m": 1.03,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 1.011,
-      "dist_ema50_pct": -2.33,
-      "vol_std_pct": 1.58,
-      "vol_24h_m": 2.91,
+      "price": 1.002,
+      "dist_ema50_pct": -2.97,
+      "vol_std_pct": 1.56,
+      "vol_24h_m": 2.81,
       "is_washed": false
     },
     {
-      "symbol": "PUMP",
-      "price": 0.002575,
-      "dist_ema50_pct": -1.51,
-      "vol_std_pct": 2.18,
-      "vol_24h_m": 11.3,
-      "is_washed": false
-    },
-    {
-      "symbol": "JUP",
-      "price": 0.1914,
-      "dist_ema50_pct": -1.21,
-      "vol_std_pct": 1.7,
-      "vol_24h_m": 1.18,
+      "symbol": "PENGU",
+      "price": 0.003162,
+      "dist_ema50_pct": -2.2,
+      "vol_std_pct": 1.59,
+      "vol_24h_m": 1.61,
       "is_washed": false
     },
     {
       "symbol": "LAYER",
-      "price": 0.0341,
-      "dist_ema50_pct": -0.92,
-      "vol_std_pct": 1.85,
-      "vol_24h_m": 4.53,
+      "price": 0.0338,
+      "dist_ema50_pct": -1.66,
+      "vol_std_pct": 1.8,
+      "vol_24h_m": 1.58,
+      "is_washed": false
+    },
+    {
+      "symbol": "PUMP",
+      "price": 0.00258,
+      "dist_ema50_pct": -1.24,
+      "vol_std_pct": 2.16,
+      "vol_24h_m": 11.8,
       "is_washed": false
     },
     {
       "symbol": "BONK",
       "price": 2e-06,
-      "dist_ema50_pct": -0.52,
-      "vol_std_pct": 1.51,
-      "vol_24h_m": 1.74,
+      "dist_ema50_pct": -0.97,
+      "vol_std_pct": 1.48,
+      "vol_24h_m": 1.93,
+      "is_washed": false
+    },
+    {
+      "symbol": "TRUMP",
+      "price": 0.753,
+      "dist_ema50_pct": -0.07,
+      "vol_std_pct": 1.75,
+      "vol_24h_m": 6.42,
       "is_washed": false
     }
   ],
