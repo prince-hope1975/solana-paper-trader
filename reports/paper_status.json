@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-24T12:00:00+00:00",
+  "timestamp_utc": "2026-12-24T20:00:00+00:00",
   "eligible_tokens": 13,
   "washed_tokens": 1,
   "washed_breadth_pct": 7.7,
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "TRUMP",
-      "price": 0.78,
-      "dist_ema50_pct": 3.19,
-      "vol_std_pct": 1.61,
-      "vol_24h_m": 2.74,
+      "price": 0.768,
+      "dist_ema50_pct": 1.58,
+      "vol_std_pct": 1.56,
+      "vol_24h_m": 3.33,
+      "is_washed": false
+    },
+    {
+      "symbol": "RENDER",
+      "price": 1.058,
+      "dist_ema50_pct": 2.07,
+      "vol_std_pct": 1.55,
+      "vol_24h_m": 2.18,
+      "is_washed": false
+    },
+    {
+      "symbol": "JUP",
+      "price": 0.1988,
+      "dist_ema50_pct": 2.27,
+      "vol_std_pct": 1.79,
+      "vol_24h_m": 1.43,
       "is_washed": false
     },
     {
       "symbol": "BONK",
       "price": 2e-06,
-      "dist_ema50_pct": 3.43,
-      "vol_std_pct": 1.43,
-      "vol_24h_m": 1.26,
-      "is_washed": false
-    },
-    {
-      "symbol": "RENDER",
-      "price": 1.072,
-      "dist_ema50_pct": 3.53,
-      "vol_std_pct": 1.53,
-      "vol_24h_m": 2.05,
-      "is_washed": false
-    },
-    {
-      "symbol": "JUP",
-      "price": 0.2019,
-      "dist_ema50_pct": 3.95,
-      "vol_std_pct": 1.79,
-      "vol_24h_m": 1.09,
-      "is_washed": false
-    },
-    {
-      "symbol": "SOL",
-      "price": 61.38,
-      "dist_ema50_pct": 4.64,
-      "vol_std_pct": 1.48,
-      "vol_24h_m": 214.47,
+      "dist_ema50_pct": 2.29,
+      "vol_std_pct": 1.47,
+      "vol_24h_m": 1.25,
       "is_washed": false
     },
     {
       "symbol": "LINK",
-      "price": 8.039,
-      "dist_ema50_pct": 4.83,
-      "vol_std_pct": 1.29,
-      "vol_24h_m": 10.29,
+      "price": 7.927,
+      "dist_ema50_pct": 3.18,
+      "vol_std_pct": 1.35,
+      "vol_24h_m": 11.75,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1578.29,
-      "dist_ema50_pct": 4.97,
-      "vol_std_pct": 1.62,
-      "vol_24h_m": 602.55,
+      "price": 1560.9,
+      "dist_ema50_pct": 3.58,
+      "vol_std_pct": 1.59,
+      "vol_24h_m": 665.38,
+      "is_washed": false
+    },
+    {
+      "symbol": "PENGU",
+      "price": 0.003382,
+      "dist_ema50_pct": 3.75,
+      "vol_std_pct": 1.71,
+      "vol_24h_m": 1.87,
       "is_washed": false
     }
   ],
