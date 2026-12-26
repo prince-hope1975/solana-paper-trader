@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-25T16:00:00+00:00",
-  "eligible_tokens": 11,
+  "timestamp_utc": "2026-12-26T00:00:00+00:00",
+  "eligible_tokens": 14,
   "washed_tokens": 1,
-  "washed_breadth_pct": 9.1,
+  "washed_breadth_pct": 7.1,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "RENDER",
-      "price": 1.043,
-      "dist_ema50_pct": 0.35,
-      "vol_std_pct": 1.54,
-      "vol_24h_m": 1.27,
+      "price": 1.035,
+      "dist_ema50_pct": -0.46,
+      "vol_std_pct": 1.53,
+      "vol_24h_m": 1.1,
       "is_washed": false
     },
     {
       "symbol": "TRUMP",
-      "price": 0.766,
-      "dist_ema50_pct": 0.85,
-      "vol_std_pct": 1.67,
-      "vol_24h_m": 3.67,
-      "is_washed": false
-    },
-    {
-      "symbol": "LINK",
-      "price": 7.847,
-      "dist_ema50_pct": 1.59,
-      "vol_std_pct": 1.32,
-      "vol_24h_m": 8.88,
+      "price": 0.764,
+      "dist_ema50_pct": 0.51,
+      "vol_std_pct": 1.62,
+      "vol_24h_m": 3.39,
       "is_washed": false
     },
     {
       "symbol": "SOL",
-      "price": 61.01,
-      "dist_ema50_pct": 2.89,
-      "vol_std_pct": 1.48,
-      "vol_24h_m": 163.21,
+      "price": 59.98,
+      "dist_ema50_pct": 0.97,
+      "vol_std_pct": 1.42,
+      "vol_24h_m": 166.37,
+      "is_washed": false
+    },
+    {
+      "symbol": "JUP",
+      "price": 0.198,
+      "dist_ema50_pct": 1.18,
+      "vol_std_pct": 1.78,
+      "vol_24h_m": 1.08,
+      "is_washed": false
+    },
+    {
+      "symbol": "LINK",
+      "price": 7.837,
+      "dist_ema50_pct": 1.29,
+      "vol_std_pct": 1.31,
+      "vol_24h_m": 8.95,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1577.04,
-      "dist_ema50_pct": 3.73,
-      "vol_std_pct": 1.55,
-      "vol_24h_m": 537.82,
+      "price": 1562.95,
+      "dist_ema50_pct": 2.51,
+      "vol_std_pct": 1.51,
+      "vol_24h_m": 567.29,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 49462.01,
-      "dist_ema50_pct": 4.57,
-      "vol_std_pct": 1.45,
-      "vol_24h_m": 1269.37,
-      "is_washed": false
-    },
-    {
-      "symbol": "VIRTUAL",
-      "price": 0.3222,
-      "dist_ema50_pct": 6.66,
-      "vol_std_pct": 1.89,
-      "vol_24h_m": 1.15,
+      "price": 49024.12,
+      "dist_ema50_pct": 3.28,
+      "vol_std_pct": 1.43,
+      "vol_24h_m": 1255.82,
       "is_washed": false
     }
   ],
