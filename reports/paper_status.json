@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-26T00:00:00+00:00",
-  "eligible_tokens": 14,
+  "timestamp_utc": "2026-12-26T08:00:00+00:00",
+  "eligible_tokens": 12,
   "washed_tokens": 1,
-  "washed_breadth_pct": 7.1,
+  "washed_breadth_pct": 8.3,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "RENDER",
-      "price": 1.035,
-      "dist_ema50_pct": -0.46,
-      "vol_std_pct": 1.53,
-      "vol_24h_m": 1.1,
+      "price": 1.02,
+      "dist_ema50_pct": -1.78,
+      "vol_std_pct": 1.5,
+      "vol_24h_m": 1.12,
       "is_washed": false
     },
     {
       "symbol": "TRUMP",
-      "price": 0.764,
-      "dist_ema50_pct": 0.51,
-      "vol_std_pct": 1.62,
-      "vol_24h_m": 3.39,
-      "is_washed": false
-    },
-    {
-      "symbol": "SOL",
-      "price": 59.98,
-      "dist_ema50_pct": 0.97,
-      "vol_std_pct": 1.42,
-      "vol_24h_m": 166.37,
-      "is_washed": false
-    },
-    {
-      "symbol": "JUP",
-      "price": 0.198,
-      "dist_ema50_pct": 1.18,
-      "vol_std_pct": 1.78,
-      "vol_24h_m": 1.08,
+      "price": 0.756,
+      "dist_ema50_pct": -0.49,
+      "vol_std_pct": 1.63,
+      "vol_24h_m": 2.53,
       "is_washed": false
     },
     {
       "symbol": "LINK",
-      "price": 7.837,
-      "dist_ema50_pct": 1.29,
+      "price": 7.807,
+      "dist_ema50_pct": 0.83,
       "vol_std_pct": 1.31,
-      "vol_24h_m": 8.95,
+      "vol_24h_m": 7.72,
+      "is_washed": false
+    },
+    {
+      "symbol": "SOL",
+      "price": 60.02,
+      "dist_ema50_pct": 0.96,
+      "vol_std_pct": 1.42,
+      "vol_24h_m": 142.35,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1562.95,
-      "dist_ema50_pct": 2.51,
-      "vol_std_pct": 1.51,
-      "vol_24h_m": 567.29,
+      "price": 1574.06,
+      "dist_ema50_pct": 3.0,
+      "vol_std_pct": 1.5,
+      "vol_24h_m": 436.6,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 49024.12,
-      "dist_ema50_pct": 3.28,
+      "price": 49282.84,
+      "dist_ema50_pct": 3.53,
       "vol_std_pct": 1.43,
-      "vol_24h_m": 1255.82,
+      "vol_24h_m": 932.36,
+      "is_washed": false
+    },
+    {
+      "symbol": "ORCA",
+      "price": 1.039,
+      "dist_ema50_pct": 5.74,
+      "vol_std_pct": 1.55,
+      "vol_24h_m": 6.37,
       "is_washed": false
     }
   ],
