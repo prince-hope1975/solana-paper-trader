@@ -1,8 +1,8 @@
 # Live Paper-Trading Dashboard (`SOL_SYNC_LIQ_SNIPER_V1`)
 
-**Last 4h Candle Scanned (UTC):** `2026-12-27T08:00:00+00:00`  
+**Last 4h Candle Scanned (UTC):** `2026-12-27T16:00:00+00:00`  
 **Status:** `STANDBY (100% USDC CASH)`  
-**Washout Meter:** `[##--------]` **1/11** liquid Solana tokens `<= -15%` below EMA50 (**9.1%** vs **45.0%** trigger)
+**Washout Meter:** `[##--------]` **1/10** liquid Solana tokens `<= -15%` below EMA50 (**10.0%** vs **45.0%** trigger)
 
 ---
 
@@ -26,13 +26,13 @@ No open positions. Capital is sitting safely in USDC cash waiting for the next s
 | Symbol | Price ($) | Dist vs EMA50 | 4h Vol Std | 24h Vol ($M) | Washed (`<= -15%`) |
 |---|---:|---:|---:|---:|:---:|
 | **PNUT** | $0.0082 | -60.58% | 6.10% | $6.21M | YES |
-| **RENDER** | $1.026 | -0.84% | 1.44% | $1.12M | no |
-| **TRUMP** | $0.759 | +0.05% | 1.59% | $1.73M | no |
-| **IO** | $0.0705 | +0.11% | 1.66% | $1.10M | no |
-| **ME** | $0.02982 | +1.33% | 3.28% | $2.64M | no |
-| **SOL** | $60.58 | +1.63% | 1.40% | $61.61M | no |
-| **LINK** | $7.897 | +1.72% | 1.30% | $4.61M | no |
-| **ORCA** | $1.029 | +3.17% | 1.66% | $2.44M | no |
+| **TRUMP** | $0.753 | -0.69% | 1.59% | $2.00M | no |
+| **RENDER** | $1.028 | -0.58% | 1.44% | $1.15M | no |
+| **ME** | $0.02955 | +0.33% | 3.29% | $1.45M | no |
+| **LINK** | $7.928 | +1.98% | 1.29% | $5.76M | no |
+| **SOL** | $61.1 | +2.33% | 1.40% | $80.00M | no |
+| **ETH** | $1607.56 | +4.03% | 1.44% | $262.74M | no |
+| **ORCA** | $1.041 | +4.09% | 1.68% | $1.52M | no |
 
 ## Recent Closed Trades
 
