@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-30T12:00:00+00:00",
-  "eligible_tokens": 13,
+  "timestamp_utc": "2026-12-30T16:00:00+00:00",
+  "eligible_tokens": 14,
   "washed_tokens": 1,
-  "washed_breadth_pct": 7.7,
+  "washed_breadth_pct": 7.1,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -16,59 +16,59 @@
       "is_washed": true
     },
     {
-      "symbol": "LINK",
-      "price": 7.487,
-      "dist_ema50_pct": -2.06,
-      "vol_std_pct": 1.28,
-      "vol_24h_m": 10.14,
+      "symbol": "RENDER",
+      "price": 0.974,
+      "dist_ema50_pct": -3.65,
+      "vol_std_pct": 1.29,
+      "vol_24h_m": 2.07,
       "is_washed": false
     },
     {
-      "symbol": "RENDER",
-      "price": 0.998,
-      "dist_ema50_pct": -1.43,
-      "vol_std_pct": 1.33,
-      "vol_24h_m": 1.89,
+      "symbol": "LINK",
+      "price": 7.38,
+      "dist_ema50_pct": -3.32,
+      "vol_std_pct": 1.29,
+      "vol_24h_m": 9.57,
       "is_washed": false
     },
     {
       "symbol": "RAY",
-      "price": 1.2658,
-      "dist_ema50_pct": -0.99,
-      "vol_std_pct": 1.57,
-      "vol_24h_m": 1.11,
+      "price": 1.2474,
+      "dist_ema50_pct": -2.34,
+      "vol_std_pct": 1.54,
+      "vol_24h_m": 1.21,
       "is_washed": false
     },
     {
       "symbol": "SOL",
-      "price": 59.98,
-      "dist_ema50_pct": 0.61,
-      "vol_std_pct": 1.1,
-      "vol_24h_m": 98.26,
+      "price": 58.83,
+      "dist_ema50_pct": -1.27,
+      "vol_std_pct": 1.12,
+      "vol_24h_m": 103.76,
       "is_washed": false
     },
     {
-      "symbol": "BTC",
-      "price": 48891.74,
-      "dist_ema50_pct": 1.2,
-      "vol_std_pct": 0.99,
-      "vol_24h_m": 920.59,
-      "is_washed": false
-    },
-    {
-      "symbol": "ETH",
-      "price": 1577.61,
-      "dist_ema50_pct": 1.76,
-      "vol_std_pct": 1.13,
-      "vol_24h_m": 408.89,
+      "symbol": "ACT",
+      "price": 0.00714,
+      "dist_ema50_pct": -0.39,
+      "vol_std_pct": 1.85,
+      "vol_24h_m": 1.61,
       "is_washed": false
     },
     {
       "symbol": "TRUMP",
-      "price": 0.774,
-      "dist_ema50_pct": 2.38,
-      "vol_std_pct": 1.48,
+      "price": 0.754,
+      "dist_ema50_pct": -0.25,
+      "vol_std_pct": 1.53,
       "vol_24h_m": 3.17,
+      "is_washed": false
+    },
+    {
+      "symbol": "BTC",
+      "price": 48417.16,
+      "dist_ema50_pct": 0.21,
+      "vol_std_pct": 0.99,
+      "vol_24h_m": 937.2,
       "is_washed": false
     }
   ],
