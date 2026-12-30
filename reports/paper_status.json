@@ -1,8 +1,8 @@
 {
-  "timestamp_utc": "2026-12-30T00:00:00+00:00",
-  "eligible_tokens": 12,
+  "timestamp_utc": "2026-12-30T12:00:00+00:00",
+  "eligible_tokens": 13,
   "washed_tokens": 1,
-  "washed_breadth_pct": 8.3,
+  "washed_breadth_pct": 7.7,
   "trigger_threshold_pct": 45.0,
   "signal_triggered": false,
   "events": [],
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "LINK",
-      "price": 7.358,
-      "dist_ema50_pct": -3.95,
-      "vol_std_pct": 1.24,
-      "vol_24h_m": 8.55,
+      "price": 7.487,
+      "dist_ema50_pct": -2.06,
+      "vol_std_pct": 1.28,
+      "vol_24h_m": 10.14,
       "is_washed": false
     },
     {
       "symbol": "RENDER",
-      "price": 0.977,
-      "dist_ema50_pct": -3.64,
-      "vol_std_pct": 1.29,
-      "vol_24h_m": 1.57,
+      "price": 0.998,
+      "dist_ema50_pct": -1.43,
+      "vol_std_pct": 1.33,
+      "vol_24h_m": 1.89,
+      "is_washed": false
+    },
+    {
+      "symbol": "RAY",
+      "price": 1.2658,
+      "dist_ema50_pct": -0.99,
+      "vol_std_pct": 1.57,
+      "vol_24h_m": 1.11,
       "is_washed": false
     },
     {
       "symbol": "SOL",
-      "price": 59.08,
-      "dist_ema50_pct": -0.79,
+      "price": 59.98,
+      "dist_ema50_pct": 0.61,
       "vol_std_pct": 1.1,
-      "vol_24h_m": 80.47,
+      "vol_24h_m": 98.26,
       "is_washed": false
     },
     {
       "symbol": "BTC",
-      "price": 47896.45,
-      "dist_ema50_pct": -0.76,
+      "price": 48891.74,
+      "dist_ema50_pct": 1.2,
       "vol_std_pct": 0.99,
-      "vol_24h_m": 853.79,
+      "vol_24h_m": 920.59,
       "is_washed": false
     },
     {
       "symbol": "ETH",
-      "price": 1539.11,
-      "dist_ema50_pct": -0.51,
-      "vol_std_pct": 1.1,
-      "vol_24h_m": 347.23,
+      "price": 1577.61,
+      "dist_ema50_pct": 1.76,
+      "vol_std_pct": 1.13,
+      "vol_24h_m": 408.89,
       "is_washed": false
     },
     {
       "symbol": "TRUMP",
-      "price": 0.755,
-      "dist_ema50_pct": 0.06,
-      "vol_std_pct": 1.49,
-      "vol_24h_m": 3.84,
-      "is_washed": false
-    },
-    {
-      "symbol": "WIF",
-      "price": 0.1172,
-      "dist_ema50_pct": 4.39,
-      "vol_std_pct": 1.68,
-      "vol_24h_m": 1.79,
+      "price": 0.774,
+      "dist_ema50_pct": 2.38,
+      "vol_std_pct": 1.48,
+      "vol_24h_m": 3.17,
       "is_washed": false
     }
   ],
