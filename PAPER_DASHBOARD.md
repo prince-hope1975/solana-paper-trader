@@ -1,8 +1,8 @@
 # Live Paper-Trading Dashboard (`SOL_SYNC_LIQ_SNIPER_V1`)
 
-**Last 4h Candle Scanned (UTC):** `2026-12-30T16:00:00+00:00`  
+**Last 4h Candle Scanned (UTC):** `2026-12-31T00:00:00+00:00`  
 **Status:** `STANDBY (100% USDC CASH)`  
-**Washout Meter:** `[##--------]` **1/14** liquid Solana tokens `<= -15%` below EMA50 (**7.1%** vs **45.0%** trigger)
+**Washout Meter:** `[#---------]` **1/18** liquid Solana tokens `<= -15%` below EMA50 (**5.6%** vs **45.0%** trigger)
 
 ---
 
@@ -26,13 +26,13 @@ No open positions. Capital is sitting safely in USDC cash waiting for the next s
 | Symbol | Price ($) | Dist vs EMA50 | 4h Vol Std | 24h Vol ($M) | Washed (`<= -15%`) |
 |---|---:|---:|---:|---:|:---:|
 | **PNUT** | $0.0082 | -60.58% | 6.10% | $6.21M | YES |
-| **RENDER** | $0.974 | -3.65% | 1.29% | $2.07M | no |
-| **LINK** | $7.38 | -3.32% | 1.29% | $9.57M | no |
-| **RAY** | $1.2474 | -2.34% | 1.54% | $1.21M | no |
-| **SOL** | $58.83 | -1.27% | 1.12% | $103.76M | no |
-| **ACT** | $0.00714 | -0.39% | 1.85% | $1.61M | no |
-| **TRUMP** | $0.754 | -0.25% | 1.53% | $3.17M | no |
-| **BTC** | $48417.2 | +0.21% | 0.99% | $937.20M | no |
+| **RENDER** | $1.023 | +1.19% | 1.41% | $2.55M | no |
+| **VIRTUAL** | $0.3146 | +2.00% | 1.51% | $1.21M | no |
+| **ACT** | $0.00733 | +2.18% | 1.91% | $1.77M | no |
+| **SOL** | $61.2 | +2.56% | 1.21% | $162.96M | no |
+| **LINK** | $7.842 | +2.62% | 1.46% | $13.58M | no |
+| **TRUMP** | $0.78 | +2.98% | 1.57% | $4.21M | no |
+| **JUP** | $0.2028 | +4.68% | 1.79% | $1.38M | no |
 
 ## Recent Closed Trades
 
