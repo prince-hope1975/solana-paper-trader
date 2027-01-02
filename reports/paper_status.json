@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2027-01-02T00:00:00+00:00",
+  "timestamp_utc": "2027-01-02T08:00:00+00:00",
   "eligible_tokens": 13,
   "washed_tokens": 1,
   "washed_breadth_pct": 7.7,
@@ -17,58 +17,58 @@
     },
     {
       "symbol": "TRUMP",
-      "price": 0.694,
-      "dist_ema50_pct": -7.34,
-      "vol_std_pct": 1.74,
-      "vol_24h_m": 3.93,
-      "is_washed": false
-    },
-    {
-      "symbol": "RAY",
-      "price": 1.1887,
-      "dist_ema50_pct": -6.64,
-      "vol_std_pct": 1.8,
-      "vol_24h_m": 1.36,
+      "price": 0.699,
+      "dist_ema50_pct": -6.13,
+      "vol_std_pct": 1.76,
+      "vol_24h_m": 4.07,
       "is_washed": false
     },
     {
       "symbol": "JUP",
-      "price": 0.1829,
-      "dist_ema50_pct": -5.37,
-      "vol_std_pct": 1.86,
-      "vol_24h_m": 1.52,
+      "price": 0.1805,
+      "dist_ema50_pct": -6.11,
+      "vol_std_pct": 1.89,
+      "vol_24h_m": 1.48,
       "is_washed": false
     },
     {
       "symbol": "LINK",
-      "price": 7.165,
-      "dist_ema50_pct": -5.33,
-      "vol_std_pct": 1.48,
-      "vol_24h_m": 13.81,
-      "is_washed": false
-    },
-    {
-      "symbol": "RENDER",
-      "price": 0.953,
-      "dist_ema50_pct": -5.02,
-      "vol_std_pct": 1.46,
-      "vol_24h_m": 1.76,
+      "price": 7.095,
+      "dist_ema50_pct": -5.78,
+      "vol_std_pct": 1.5,
+      "vol_24h_m": 15.75,
       "is_washed": false
     },
     {
       "symbol": "LAYER",
-      "price": 0.0327,
-      "dist_ema50_pct": -4.55,
+      "price": 0.0322,
+      "dist_ema50_pct": -5.6,
       "vol_std_pct": 1.7,
-      "vol_24h_m": 2.08,
+      "vol_24h_m": 2.24,
+      "is_washed": false
+    },
+    {
+      "symbol": "RAY",
+      "price": 1.2005,
+      "dist_ema50_pct": -5.22,
+      "vol_std_pct": 1.84,
+      "vol_24h_m": 1.56,
       "is_washed": false
     },
     {
       "symbol": "BOME",
-      "price": 0.000413,
-      "dist_ema50_pct": -4.42,
-      "vol_std_pct": 1.91,
-      "vol_24h_m": 1.03,
+      "price": 0.000409,
+      "dist_ema50_pct": -4.93,
+      "vol_std_pct": 1.92,
+      "vol_24h_m": 1.14,
+      "is_washed": false
+    },
+    {
+      "symbol": "RENDER",
+      "price": 0.958,
+      "dist_ema50_pct": -4.13,
+      "vol_std_pct": 1.5,
+      "vol_24h_m": 2.0,
       "is_washed": false
     }
   ],
